@@ -11,10 +11,14 @@
             "id": "5e11b8fea47fd5e2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Zombies/Imp.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Imp"
             }
           }
         ]
@@ -180,8 +184,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "178fdffa898a4f51",
+  "active": "5e11b8fea47fd5e2",
   "lastOpenFiles": [
+    "Zombies/Browncoat Zombie.md",
+    "Zombies/Imp.md",
+    "Zombies/Flag Zombie.md",
+    "Zombies/Brickhead Zombie.md",
+    "Zombies/Buckethead Zombie.md",
+    "Zombies/Conehead Zombie.md",
+    "Zombies/Screen Door Zombie.md",
+    "Zombie Template.md",
+    "Images/Classes/sneaky_class.png",
+    "Images/Classes/hearty_class.png",
+    "Plant Template.md",
+    "Zombies",
     "Plants/Cold-slaw.md",
     "Images/Power Mint Families/winter-mint_family.png",
     "Plants/Cabbage-pult.md",
@@ -205,18 +221,7 @@
     "Plants/Primal Violet.md",
     "Plants/Umbrella Leaf.md",
     "Plants/Sun Magnet.md",
-    "Plants/Magnifying Grass.md",
-    "Plants/Magnet-shroom.md",
     "Images/Power Mint Families/comple-mint_family.png",
-    "Images/Power Mint Families/enlighten-mint.png",
-    "Plants/Gold Magnet.md",
-    "Plants/Shroom for Two.md",
-    "Plants/Spore-shroom.md",
-    "Plants/Puff-shroom.md",
-    "Plants/Bellflower.md",
-    "Images/Power Mint Families/enchant-mint_family.png",
-    "Plants/Party Thyme.md",
-    "Plants/Button-shroom.md",
     "Images/Plants/frost-shroom_0",
     "Images/Plants/snow_repeater_0",
     "Images/Plants/sunnier-shroom_0",
@@ -225,7 +230,6 @@
     "Images/Power Mint Families/pepper-mint_family_0",
     "Images/Power Mint Families/contain-mint_family_0",
     "Images/Power Mint Families/arma-mint_family_0",
-    "Images/Power Mint Families/ail-mint_family_0",
-    "Images/Power Mint Families/comple-mint_family_0"
+    "Images/Power Mint Families/ail-mint_family_0"
   ]
 }

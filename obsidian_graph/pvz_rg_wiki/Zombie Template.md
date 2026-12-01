@@ -1,5 +1,7 @@
 # Zombie Name
 
+Short summary of the zombie.
+
 ![[missing_image.png|236]]
 
 | Class             | ![[missing_image.png\|53]] |
@@ -7,7 +9,9 @@
 | Tribes            |                            |
 ## Origins
 
-Information about the plant's origins, inspiration, or first appearance.
+Information about the zombie's origins, inspiration, or first appearance.
+
+Zombie is an official Plants vs Zombie zombie that made its debut in 
 ## In PvZ: Rogue Garden
 
 Description of the zombie in Rogue Garden.
@@ -34,16 +38,16 @@ Almanac entry.
 Description of the zombie in ZPG - Zombie RPG.
 ### Inventory
 
-
+| Weapon     |     |
+| ---------- | --- |
+| Gadget     |     |
+| Armour     |     |
+| Accessory  |     |
 ### Statistics
 
 | Toughness  |     |
 | ---------- | --- |
 | Brain cost |     |
-| Weapon     |     |
-| Gadget     |     |
-| Armour     |     |
-| Accessory  |     |
 ### Almanac
 
 Almanac entry.
