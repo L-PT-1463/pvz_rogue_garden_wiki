@@ -7,7 +7,7 @@ Strawberrian is a melee plant that swings at zombies in its lane or neighbouring
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                             |
+| Tribes            | [[Berry Tribe\|Berry]]                                      |
 ## Origins
 
 Strawberrian is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it attacks the neighbouring lanes every time a berry is played.

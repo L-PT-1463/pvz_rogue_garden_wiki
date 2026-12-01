@@ -7,7 +7,7 @@ Hibernating Beary is a defensive plant that gets mad when attacked.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]           |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                             |
+| Tribes            | [[Berry Tribe\|Berry]]                                      |
 ## Origins
 
 Hibernating Beary is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a no-damage plant that gains damage when attacked.

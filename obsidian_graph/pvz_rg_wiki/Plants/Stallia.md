@@ -7,7 +7,7 @@ Stallia is a instant use staller that burst into a cloud of slowing fumes.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[contain-mint_family.png\|53]]<br>[[Contain-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Stallia is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where upon having contact with a zombie it explodes into a cloud of slowing fumes in a 3x3 area.

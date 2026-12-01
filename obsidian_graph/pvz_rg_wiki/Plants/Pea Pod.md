@@ -7,7 +7,7 @@ Pea Pod is a straight-shooter that grows in stages, firing up to five peas at th
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Pea Pod is an official Plants vs Zombies plant that made its debut in Plants vs Zombies 2, where multiple can be placed on the same tile, to allow up to five peas to be fired at the zombies at once.

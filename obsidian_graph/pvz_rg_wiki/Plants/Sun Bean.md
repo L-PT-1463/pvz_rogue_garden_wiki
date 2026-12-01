@@ -7,7 +7,7 @@ Sun Bean is a single-use plant that when consumed infects zombies with solar ene
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                           |
+| Tribes            | [[Bean Tribe\|Bean]]                                     |
 ## Origins
 
 Sun Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it serves as a supporting sun producer, that turns the health of zombies that consume it into sun when they take damage.

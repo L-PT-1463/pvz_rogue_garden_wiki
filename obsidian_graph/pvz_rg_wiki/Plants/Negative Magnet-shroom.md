@@ -7,7 +7,7 @@ Negative Magnet-shroom is a mushroom that attracts metallic objects from the zom
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]         |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Negative Magnet-shroom is a new Rogue Garden universe plant based on the Electromagnet-shroom from Plants vs Zombies All Stars and [[Magnet-shroom]]'s Plants vs Zombies 2 [[Plant Food]] power, where it shoots metallic items back at the zombies.

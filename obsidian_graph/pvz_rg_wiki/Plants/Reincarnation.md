@@ -7,7 +7,7 @@ Reincarnation is a plant that turns into other plants.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enchant-mint_family.png\|53]]<br>[[Enchant-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Reincarnation is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where as long as it isn't planted, every turn it becomes a different plant with a slight stat buff.

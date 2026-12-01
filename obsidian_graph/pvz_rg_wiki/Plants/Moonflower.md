@@ -9,7 +9,7 @@ Sunflower is a supporting plant that generates sun.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Moonflower is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it's a shadow plant sun-producer that powers other shadow plants in the 3x3 area around it.

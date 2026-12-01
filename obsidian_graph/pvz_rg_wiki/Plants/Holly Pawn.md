@@ -7,7 +7,7 @@ Holly Pawn is a weak wall created by the Holly Knight.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                                 |
+| Tribes            | [[Berry Tribe\|Berry]]                                          |
 ## Origins
 
 Holly Pawn is based on the Holly Barrier, an official plant that made its debut in Plants vs Zombies 2. More specifically, Holly Pawn takes after the Holly Barrier's projectiles, which act as weak walls once planted.

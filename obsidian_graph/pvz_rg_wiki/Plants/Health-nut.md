@@ -7,7 +7,7 @@ Health-nut is a tall defensive plant that blocks zombies while hitting back with
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                                   |
+| Tribes            | [[Nut Tribe\|Nut]]                                              |
 ## Origins
 
 Health-nut is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a plant with damage, which instead attacks using its health value.

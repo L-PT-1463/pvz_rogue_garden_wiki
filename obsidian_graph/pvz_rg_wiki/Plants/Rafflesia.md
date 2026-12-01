@@ -7,7 +7,7 @@ Rafflesia is a ranged plant that lobs bubbles of acid at the zombies.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                    |
+| Tribes            | [[Flower Tribe\|Flower]]                            |
 ## Origins
 
 Rafflesia is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it creates bubbles that travel to the back of the lane where they blow up to damage zombies.

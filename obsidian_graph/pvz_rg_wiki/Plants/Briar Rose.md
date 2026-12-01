@@ -7,7 +7,7 @@ Briar Rose is a melee plant that attacks zombies to protect other flowers.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]             |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Briar Rose is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it instantly vanquishes any zombie that hurts a flower.
@@ -39,7 +39,7 @@ Briar Rose is a regular plant from the [[Jurassic Marsh]] and [[The Zombosseum]]
 
 It whips the tile in front of itself with its vines, making a Straight attack if there is a zombie in range.
 
-If a [[Flower Tribe]] plant is hurt, Briar Rose shoots a thorn at the zombie that did it, making a Straight *[[Pierce]]* attack.
+If a [[Flower Tribe|Flower]] is hurt, Briar Rose shoots a thorn at the zombie that did it, making a Straight *[[Pierce]]* attack.
 ### Almanac
 
 Almanac entry.

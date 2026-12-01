@@ -7,7 +7,7 @@ Spyris is a ranged support flower with an all-seeing eye.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]] |
 | :---------------- | --------------------------------------------- |
 | Power Mint family | ![[missing_image.png\|53]]                    |
-| Tribes            | [[Flower Tribe]]                              |
+| Tribes            | [[Flower Tribe\|Flower]]                      |
 ## Origins
 
 Spyris is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it allows the player to see what zombies are hiding in gravestones.

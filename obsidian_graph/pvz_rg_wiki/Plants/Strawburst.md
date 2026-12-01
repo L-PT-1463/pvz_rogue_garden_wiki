@@ -7,7 +7,7 @@ Strawburst is a heavy berry artillery that powers over time to deliver devastati
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[bombard-mint_family.png\|53]]<br>[[Bombard-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                             |
+| Tribes            | [[Berry Tribe\|Berry]]                                      |
 ## Origins
 
 Strawburst is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is a manual plant that grows in stages, increasing the damage and area of effect of the projectile with each stage.

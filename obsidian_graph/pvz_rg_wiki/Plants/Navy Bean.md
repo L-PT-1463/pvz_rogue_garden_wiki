@@ -7,7 +7,7 @@ Navy Bean is a ranged attacker plant that buffs aquatic plants.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                            |
+| Tribes            | [[Bean Tribe\|Bean]]                                      |
 ## Origins
 
 Navy Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it buffs all amphibious plants when planted.

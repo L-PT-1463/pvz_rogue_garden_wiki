@@ -7,7 +7,7 @@ Cro-Magnolia is a flower that powers the attack of nearby plants.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]       |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Cro-Magnolia is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it increases the attack of nearby plants when planted as an evolution.

@@ -7,7 +7,7 @@ Cardboard Snow Pea is a straight-shooter that shoots chilling peas at the zombie
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                             |
+| Tribes            | [[Pea Tribe\|Pea]]                                        |
 ## Origins
 
 Cardboard Scaredy-shroom  is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game.

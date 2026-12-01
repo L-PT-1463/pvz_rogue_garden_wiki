@@ -7,7 +7,7 @@ Poison-shroom is a ranged poisonous attacker.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Poison-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it deals more damage to the zombie hero than zombie minions.

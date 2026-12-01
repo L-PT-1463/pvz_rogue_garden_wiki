@@ -7,7 +7,7 @@ Fire Pea is a straight-shooter that shoots burning peas at the zombies.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]       |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[pepper-mint_family.png\|53]]<br>[[Pepper-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                             |
+| Tribes            | [[Pea Tribe\|Pea]]                                        |
 ## Origins
 
 Fire Pea is based on the official Plants vs Zombie plant Flaming Pea, most commonly known from its later appearances where it is named Fire Peashooter, that made its debut in Plants vs Zombies Adventures, where it serves as a fire variant of the [[Peashooter]].

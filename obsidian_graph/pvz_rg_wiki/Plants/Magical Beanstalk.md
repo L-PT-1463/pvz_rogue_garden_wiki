@@ -7,7 +7,7 @@ Magical Beanstalk is an atypical beanstalk that attacks with shadow magic.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Magical Beanstalk is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it can only be obtained if specifically created by another card, and is an incredibly cheap high stat plant.

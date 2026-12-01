@@ -6,7 +6,7 @@ Sling Pea is a ranged plant that shoots barrages of peas at the zombies.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]    |
 | :---------------- | ------------------------------------------------------ |
 | Power Mint family | ![[arma-mint_family.png\|53]]<br>[[Arma-mint Familiy]] |
-| Tribes            | [[Pea Tribe]]                                          |
+| Tribes            | [[Pea Tribe\|Pea]]                                     |
 ## Origins
 
 Sling Pea is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it fires a barrage of peas, spread across the front-most zombies of each lane.

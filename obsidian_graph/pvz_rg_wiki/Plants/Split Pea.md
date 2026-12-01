@@ -7,7 +7,7 @@ Split Pea is a straight-shooter that shoots peas at the zombies both in front an
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Split Pea is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it serves as a counter to the [[Digger Zombie]], which attacks the garden from behind. Split Pea shoots one pea forwards and two peas backwards.

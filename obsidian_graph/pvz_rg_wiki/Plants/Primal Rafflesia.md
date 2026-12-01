@@ -7,7 +7,7 @@ Primal Rafflesia is a ranged plant that lobs bubbles of poisoning acid at the zo
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                    |
+| Tribes            | [[Flower Tribe\|Flower]]                            |
 ## Origins
 
 Primal Rafflesia is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it serves as [[Rafflesia]]'s primal counterpart, firing bubbles directly at the zombies.

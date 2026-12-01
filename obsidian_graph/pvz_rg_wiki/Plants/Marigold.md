@@ -7,7 +7,7 @@ Marigold is a plant that produces coins.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]               |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Marigold is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it serves as a way to generate coins.

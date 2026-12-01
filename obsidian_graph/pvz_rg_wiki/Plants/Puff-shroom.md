@@ -7,7 +7,7 @@ Puff-shroom is a mushroom that fires a cloud of spores, hitting zombies in a med
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Puff-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it can be planted for free and attacks in a straight line, but only on a short range and falls asleep during the day.

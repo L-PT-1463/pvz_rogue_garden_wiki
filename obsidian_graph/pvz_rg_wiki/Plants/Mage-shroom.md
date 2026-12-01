@@ -7,7 +7,7 @@ Mage-shroom is a magical mushroom that shoots ice and fire at the zombies.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enchant-mint_family.png\|53]]<br>[[Enchant-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                          |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                                |
 ## Origins
 
 Mage-shroom is based on two official plants from Plants vs Zombies 2 China, those being Cryo-shroom and Pyro-shroom. In their origin game, they are exact copies of one another, firing elemental projectiles that power up over time in three stages. The only difference between them is Cryo-shroom shoots ice and Pyro-shroom shoots fire.

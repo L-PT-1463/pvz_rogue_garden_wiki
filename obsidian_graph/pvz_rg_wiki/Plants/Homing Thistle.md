@@ -7,7 +7,7 @@ Homing Thistle is a long distance plant that targets the front-most zombie in th
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]           |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Homing Thistle is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts as a direct successor to [[Cattail]], acting very similarly to it, but shooting only one spike per attack and being a ground plant rather than an aquatic one.

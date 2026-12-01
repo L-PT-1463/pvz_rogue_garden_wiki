@@ -7,7 +7,7 @@ Cardboard Magnet-shroom is a standee that attracts metallic objects from the zom
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]         |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Cardboard Magnet-shroom is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game.

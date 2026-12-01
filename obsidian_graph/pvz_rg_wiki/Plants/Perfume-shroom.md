@@ -7,7 +7,7 @@ Perfume-shroom is a mushroom that releases perfumes in its lane.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]         |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Perfume-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it can turn the dinosaurs of the [[Jurassic Marsh]] against their zombie allies.

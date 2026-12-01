@@ -7,7 +7,7 @@ Snow Repeater is a straight-shooter that shoots two chilling peas at a time at t
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                             |
+| Tribes            | [[Pea Tribe\|Pea]]                                        |
 ## Origins
 
 Snow Repeater is a new Rogue Garden universe plant, created for PvZ Lawnmaggedon, as an elemental counterpart of the [[Repeater]], allowing the [[Snow Pea]] mutation to be more viable.

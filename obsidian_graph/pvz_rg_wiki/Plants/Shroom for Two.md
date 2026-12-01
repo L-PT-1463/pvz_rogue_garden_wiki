@@ -7,7 +7,7 @@ Shroom for Two is a couple of mushrooms that fires a cloud of spores, hitting zo
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Shroom for Two is an official plant that made its debut in Plants vs Zombies Heroes, where it is a low-stat plant that creates a [[Puff-shroom]] in its lane when played.

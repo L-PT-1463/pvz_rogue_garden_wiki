@@ -7,7 +7,7 @@ Primal Violet is an ferocious plant that shrinks zombies down.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enchant-mint_family.png\|53]]<br>[[Enchant-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Primal Violet is based on the [[Shrinking Violet]], an official plant that made its debut in Plants vs Zombies 2. More specifically, Primal Violet takes after Shrinking Violet's visual design in Plants vs Zombies Heroes, where it has sharp teeth and spikes on its head.

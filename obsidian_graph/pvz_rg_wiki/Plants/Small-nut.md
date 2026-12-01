@@ -7,7 +7,7 @@ Small-nut is a ranged attacker and a small nut.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]      |
 | :---------------- | ------------------------------------------------------ |
 | Power Mint family | ![[arma-mint_family.png\|53]]<br>[[Arma-mint Familiy]] |
-| Tribes            | [[Nut Tribe]]                                          |
+| Tribes            | [[Nut Tribe\|Nut]]                                     |
 ## Origins
 
 Small-nut is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it acts as the featureless [[Peashooter]] counterpart for the [[Guardian Class]].

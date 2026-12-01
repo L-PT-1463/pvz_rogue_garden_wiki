@@ -7,7 +7,7 @@ Puffball is an explosive mushroom that poisons zombies.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Puffball is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is an instant use plant that damages three columns and poisons all zombies.

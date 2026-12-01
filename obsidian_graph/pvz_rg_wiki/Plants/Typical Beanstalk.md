@@ -7,7 +7,7 @@ Typical Beanstalk is a typical beanstalk with a tendency to spread.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Typical Beanstalk is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it conjures a leafy plant if planted next to a leafy plant.

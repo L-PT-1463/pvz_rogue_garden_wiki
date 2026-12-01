@@ -7,7 +7,7 @@ Cactus is a straight-shooter plant, that fires thorns at zombies.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]       |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Cactus is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it serves as a counter to the flying [[Balloon Zombie]], but otherwise acts like a [[Peashooter]].

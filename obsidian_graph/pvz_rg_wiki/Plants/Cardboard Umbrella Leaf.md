@@ -7,7 +7,7 @@ Cardboard Umbrella Leaf is a support plant that protects other plants from threa
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]             |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                                |
+| Tribes            | [[Flower Tribe\|Flower]]                                        |
 ## Origins
 
 Cardboard Umbrella Leaf is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game

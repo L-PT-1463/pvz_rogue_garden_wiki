@@ -7,7 +7,7 @@ Scaredy-shroom is a straight-shooter mushroom that attacks zombies from afar, bu
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]   |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Scaredy-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it is a cheap night-time counterpart to the [[Peashooter]], with the downside of cowering when zombies are near.

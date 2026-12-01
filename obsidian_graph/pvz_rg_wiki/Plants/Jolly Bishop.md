@@ -7,7 +7,7 @@ Jolly Bishop is a ranged attacker with frosted leaves.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                           |
+| Tribes            | [[Berry Tribe\|Berry]]                                    |
 ## Origins
 
 Jolly Bishop is based on the Jolly Holly, an official plant that made its debut in Plants vs Zombies Heroes. In that game, it freezes zombies in the neighbouring lanes on its turn.

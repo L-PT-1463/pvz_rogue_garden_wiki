@@ -7,7 +7,7 @@ Grapeshot is an instant use explosive plant that releases bouncy grape projectil
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[bombard-mint_family.png\|53]]<br>[[Bombard-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                             |
+| Tribes            | [[Berry Tribe\|Berry]]                                      |
 ## Origins
 
 Grapeshot is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts as a 3x3 instant use explosive plant that also shoots bouncy grape projectiles in multiple directions.

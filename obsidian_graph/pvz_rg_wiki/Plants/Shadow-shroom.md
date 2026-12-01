@@ -7,7 +7,7 @@ Shadow-shroom is an single-use shadow mushroom that poisons zombies.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                          |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                                |
 ## Origins
 
 Shadow-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where upon entering contact with a zombie poisons it. If it is powered, the poison also spreads across zombies.

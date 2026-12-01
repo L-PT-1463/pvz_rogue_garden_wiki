@@ -7,7 +7,7 @@ Toadstool is a sun-producing close quarters attacker that strikes zombies with i
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                       |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                             |
 ## Origins
 
 Toadstool is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it can swallow zombies from a few tiles away, generating sun once it digests them.

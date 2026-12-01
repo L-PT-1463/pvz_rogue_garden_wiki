@@ -7,7 +7,7 @@ Draftodil is a stalling plant that shoots wind bursts at the zombies.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[contain-mint_family.png\|53]]<br>[[Contain-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Draftodil is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it shoots weak balls of wind that slightly slow zombies and are more effective against flying targets.

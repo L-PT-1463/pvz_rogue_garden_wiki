@@ -7,7 +7,7 @@ Gold Bloom is an instant use plant that generates sun.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Gold Bloom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts a instant-use source of sun.

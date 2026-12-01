@@ -7,7 +7,7 @@ The Water Chestnut Brothers are a pair of plants that slide down the garden to h
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]         |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                             |
+| Tribes            | [[Nut Tribe\|Nut]]                                        |
 ## Origins
 
 The Water Chestnut Brothers are an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where they slide down the lane, damaging zombies and leaving behind a chilling trail.

@@ -7,7 +7,7 @@ Piñuta is a papier-mâché defensive plant that releases nuts when broken open.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                                   |
+| Tribes            | [[Nut Tribe\|Nut]]                                              |
 ## Origins
 
 Piñuta is a Rogue Garden-original plant. Its name is a portemanteau of piñata, the item it is based on, and nut.

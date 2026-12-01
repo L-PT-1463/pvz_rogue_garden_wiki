@@ -7,7 +7,7 @@ Cardboard Sunflower is a supporting standee that generates sun.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Cardboard Sunflower is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game.

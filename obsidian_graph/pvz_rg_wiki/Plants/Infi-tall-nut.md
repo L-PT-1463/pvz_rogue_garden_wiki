@@ -7,7 +7,7 @@ Infi-tall-nut is a hefty protective barrier plant that blocks the advance of the
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                                   |
+| Tribes            | [[Nut Tribe\|Nut]]                                              |
 ## Origins
 
 Infi-tall-nut is an official Plants vs Zombie plant that made its debut in the now discontinued, China-exclusive game Plants vs Zombies All Stars. It is the final tier of the [[Wall-nut]] evolutionary line, and is essentially just a [[Tall-nut]] with [[Infi-nut]]'s gimmick.

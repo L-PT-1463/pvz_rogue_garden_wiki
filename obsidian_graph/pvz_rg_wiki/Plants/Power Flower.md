@@ -7,7 +7,7 @@ Power Flower is a ranged attacker that shoots light beams and heals plants.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]               |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Power Flower is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it shoots a piercing beam of light and heals the zombie hero based on how many flowers are in the garden. 
@@ -39,7 +39,7 @@ Power Flower is a regular plant from the [[Lost City]] and [[Steam City]].
 
 It shoots a beam of light down its lane, making a Straight *[[Strikethrough]]* attack if there is a zombie in range.
 
-At the start of the turn, it heals the plants in its lane for a value proportional to the number of [[Flower Tribe]] plants in the garden.
+At the start of the turn, it heals the plants in its lane for a value proportional to the number of [[Flower Tribe|Flower]] in the garden.
 ### Almanac
 
 Almanac entry.

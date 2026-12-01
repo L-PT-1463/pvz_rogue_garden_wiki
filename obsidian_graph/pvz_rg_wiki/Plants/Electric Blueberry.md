@@ -7,7 +7,7 @@ Electric Blueberry is a ranged berry that summons storm clouds to strike the zom
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]       |
 | :---------------- | ----------------------------------------------------- |
 | Power Mint family | ![[fila-mint_family.png\|53]]<br>[[Fila-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                       |
+| Tribes            | [[Berry Tribe\|Berry]]                                |
 ## Origins
 
 Electric Blueberry is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it strikes a zombie down with lightning after a long cooldown.

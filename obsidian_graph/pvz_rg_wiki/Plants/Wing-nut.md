@@ -7,7 +7,7 @@ Wing-nut is a flying nut that prevents zombies from attacking.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]] |
 | :---------------- | ------------------------------------------- |
 | Power Mint family | ![[missing_image.png\|53]]                  |
-| Tribes            | [[Nut Tribe]], [[Pea Tribe]]                |
+| Tribes            | [[Nut Tribe\|Nut]], [[Pea Tribe\|Pea]]      |
 ## Origins
 
 Wing-nut is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it blocks zombie Bonus Attacks.

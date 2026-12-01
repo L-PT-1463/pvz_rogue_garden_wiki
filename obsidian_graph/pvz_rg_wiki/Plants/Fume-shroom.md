@@ -7,7 +7,7 @@ Fume-shroom is a mushroom that fires a cloud of spores, hitting all zombies in a
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]         |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Fume-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it can hit multiple zombies with its attack, and acts as a counter against the [[Screen Door Zombie]], whose shield the Fume-shroom can ignore.

@@ -7,7 +7,7 @@ Snapdragon is a close-range plant that breathes fire onto multiple lanes to burn
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[pepper-mint_family.png\|53]]<br>[[Pepper-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Snapdragon is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it spits fire in the 2x3 area in front of itself.

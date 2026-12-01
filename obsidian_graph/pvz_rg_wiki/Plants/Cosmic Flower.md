@@ -7,7 +7,7 @@ Cosmic Flower is sun producer that harnesses the powers of the cosmos.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Cosmic Flower is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it makes strikethrough attacks and conjures a flower, granting it the same power.
@@ -41,7 +41,7 @@ It does not attack. If granted an attack, it shoots a cosmic laser down its lane
 
 If hit by a Munch attack, Cosmic Flower heals the zombie that bit it.
 
-While in [[ZCorp IST Headquarters]], if a [[Solar Winds]] event takes place, Cosmic Flower turns into a random [[Flower Tribe]] plant.
+While in [[ZCorp IST Headquarters]], if a [[Solar Winds]] event takes place, Cosmic Flower turns into a random [[Flower Tribe|Flower]].
 ### Almanac
 
 Almanac entry.

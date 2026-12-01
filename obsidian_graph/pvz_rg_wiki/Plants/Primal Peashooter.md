@@ -7,7 +7,7 @@ Peashooter is a straight-shooter that shoots peas at the zombies.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Primal Peashooter is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it serves as the [[Peashooter]]'s primal counterpart, firing peas that knock zombies back.

@@ -7,7 +7,7 @@ Bean Counter is an office plant that grows in power as it counts beans.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Bean Counter is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it gives the player beans and gains a stat buff whenever a bean is played.

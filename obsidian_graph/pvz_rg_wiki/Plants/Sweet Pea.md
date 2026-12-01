@@ -7,7 +7,7 @@ Sweet Pea is a straight-shooter that shoots candy at the zombies while luring th
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Sweet Pea is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies Adventures, though its mechanics in the Rogue Garden universe are inspired by its appearance in Plants vs Zombies Heroes, where it acts as a stronger [[Peashooter]] that can move zombies to its lane.

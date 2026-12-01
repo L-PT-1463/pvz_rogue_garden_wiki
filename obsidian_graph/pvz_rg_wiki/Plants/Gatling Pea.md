@@ -7,7 +7,7 @@ Gatling Pea is a straight-shooter that shoots four peas at a time at the zombies
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Gatling Pea is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it is an evolution of the [[Repeater]] that shoots four peas at a time at the zombies in its lane.

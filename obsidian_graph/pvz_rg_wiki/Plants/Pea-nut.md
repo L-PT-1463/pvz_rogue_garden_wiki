@@ -7,7 +7,7 @@ Pea-nut is a hybrid wall and attacker.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Pea Tribe]], [[Nut Tribe]]                                    |
+| Tribes            | [[Pea Tribe\|Pea]], [[Nut Tribe\|Nut]]                          |
 ## Origins
 
 Pea-nut is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is an exact replica of a Peashooter and Wall-nut combined, which loses half its attack speed once it reaches half health.

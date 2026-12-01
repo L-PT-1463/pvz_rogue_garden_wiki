@@ -7,7 +7,7 @@ Bellflower is a musical ranged plant.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enchant-mint_family.png\|53]]<br>[[Enchant-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Bellflower is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it acts as the featureless [[Peashooter]] counterpart for the [[Solar Class]].

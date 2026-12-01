@@ -7,7 +7,7 @@ Weenie Beanie is a basic melee bean.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Weenie Beanie is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it acts as the featureless [[Peashooter]] counterpart for the [[Smarty Class]].

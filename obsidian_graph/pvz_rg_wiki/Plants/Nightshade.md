@@ -7,7 +7,7 @@ Nightshade is a shadow plant that slaps zombies in melee range, and shoots petal
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Nightshade is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it can attack zombies in melee range for high damage up to three times. When powered it can attack at a range for less damage but periodically regenerates its petals.

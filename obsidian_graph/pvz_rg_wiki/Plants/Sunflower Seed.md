@@ -7,7 +7,7 @@ Sunflower Seed is a small seed that turns into a sunflower.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Sunflower Seed is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it turns into a [[Sunflower]] when vanquished.

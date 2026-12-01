@@ -7,7 +7,7 @@ Squirty-shroom is an aquatic straight-shooter mushroom that attacks zombies from
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]   |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Squirty-shroom is a Rogue Garden-original plant, created to act as an aquatic counterpart to the [[Scaredy-shroom]], similarly to [[Sea-shroom]] to [[Puff-shroom]].

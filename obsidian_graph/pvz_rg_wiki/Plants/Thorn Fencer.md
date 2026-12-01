@@ -7,7 +7,7 @@ Thorn Fencer is a melee plant that attacks faster the longer it attacks.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]     |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Thorn Fencer is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it makes slower more powerful attacks against low-health targets.

@@ -7,7 +7,7 @@ Cosmic-shroom is a mushroom that harnesses the powers of the cosmo.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Nut]]                             |
 ## Origins
 
 Cosmic-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it conjures a mushroom with buffed attack.
@@ -43,7 +43,7 @@ Cosmic-shroom is a regular plant from [[ZCorp IST Headquarters]].
 
 It shoots cosmic spores, making a Lobbed attack at the front-most zombie in its lane.
 
-While in [[ZCorp IST Headquarters]], if a [[Time Twist]] event takes place, Cosmic-shroom turns into a random [[Mushroom Tribe]] plant.
+While in [[ZCorp IST Headquarters]], if a [[Time Twist]] event takes place, Cosmic-shroom turns into a random [[Mushroom Tribe|Mushroom]].
 
 While in a [[Black Hole]] garden, at the start of the turn, Cosmic-shroom creates a Cosmic-shroom in the garden. After using this abiltiy, it cannot do so again for a few turns.
 ### Almanac

@@ -7,7 +7,7 @@ Poppin' Poppies is a melee plant that summons healing buds.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Poppin' Poppies is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it spawns a [[Lil' Buddy]] in its lane and neighbouring lanes.

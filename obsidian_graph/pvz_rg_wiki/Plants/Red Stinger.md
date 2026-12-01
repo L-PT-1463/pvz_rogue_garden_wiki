@@ -7,7 +7,7 @@ Red Stinger is a straight-shooter that fires up to two petals at a time at the z
 | Class             | ![[guardian_class.png\|53]]<br>[[Red Stinger]]              |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Red Stinger is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts as either a [[Repeater]], a weak [[Wall-nut]] or a hybrid of the two depending on how far down the lawn it is placed.

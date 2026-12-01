@@ -7,7 +7,7 @@ Hypno-shroom is an instant use plant, consumed by the zombies to turn them again
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enchant-mint_family.png\|53]]<br>[[Enchant-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                          |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                                |
 ## Origins
 
 Hypno-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where upon being consumed by a zombie, it turns it around and makes it attack other zombies before walking off the garden.

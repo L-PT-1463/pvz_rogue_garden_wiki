@@ -7,7 +7,7 @@ Galacta-Cactus is an attacking plant that shoots spikes in large quantities.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]       |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Galacta-Cactus is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it, when vanquished, it deals it attacks all plants and zombies, as well as both heroes, ignoring their shields.

@@ -7,7 +7,7 @@ Lily of Alchemy is a lobber plant that throws poisonous vials at the zombies.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                    |
+| Tribes            | [[Flower Tribe\|Flower]]                            |
 ## Origins
 
 Lily of the Vial is an official Plants vs Zombies plant that made its debut in Plants vs Zombies 2 China, where it lobs flower buds that poison zombies on impact. Its poison can stack.

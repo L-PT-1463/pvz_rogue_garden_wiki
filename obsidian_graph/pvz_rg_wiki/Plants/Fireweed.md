@@ -7,7 +7,7 @@ Fireweed is a ranged plant that shoots fire.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]           |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[pepper-mint_family.png\|53]]<br>[[Pepper-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Fireweed is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it creates hot lava where it is placed.

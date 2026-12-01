@@ -7,7 +7,7 @@ Grapes of Wrath are a ranged plant that hits the largest threat with its largest
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]        |
 | :---------------- | ------------------------------------------------------ |
 | Power Mint family | ![[arma-mint_family.png\|53]]<br>[[Arma-mint Familiy]] |
-| Tribes            | [[Berry Tribe]]                                        |
+| Tribes            | [[Berry Tribe\|Berry]]                                 |
 ## Origins
 
 Grapes of Wrath is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where once vanquished it makes a high damage attack at the zombie hero.

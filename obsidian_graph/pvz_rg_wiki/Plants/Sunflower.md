@@ -7,7 +7,7 @@ Sunflower is a supporting plant that generates sun.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Sunflower is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it serves as the first sun producer, generating sun passively.

@@ -7,7 +7,7 @@ Marine Bean is a marine bean that is buffed by the presence of other marine plan
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]] |
 | :---------------- | --------------------------------------------- |
 | Power Mint family | ![[missing_image.png\|53]]                    |
-| Tribes            | [[Bean Tribe]]                                |
+| Tribes            | [[Bean Tribe\|Bean]]                          |
 ## Origins
 
 Marine Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it gains a stat buff based on the number of amphibious plants on the garden.

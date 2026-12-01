@@ -7,7 +7,7 @@ Moonbean is a melee plant fires moon beams at the zombies, powering shadow plant
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Moonbean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it shuffles Magical Beanstalks into the player's deck after it attacks.

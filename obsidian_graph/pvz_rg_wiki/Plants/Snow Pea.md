@@ -7,7 +7,7 @@ Snow Pea is a straight-shooter that shoots chilling peas at the zombies to slow 
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                             |
+| Tribes            | [[Pea Tribe\|Pea]]                                        |
 ## Origins
 
 Snow Pea is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it shoots chilling peas at the zombies in its lane to slow them down.

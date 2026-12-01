@@ -7,7 +7,7 @@ Buttercup is a stalling wall that throws butter at the zombies that try to eat i
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[contain-mint_family.png\|53]]<br>[[Contain-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Buttercup is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is a defensive wall that throws butter at zombies eating it.

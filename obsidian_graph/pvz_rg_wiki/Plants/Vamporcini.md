@@ -7,7 +7,7 @@ Vamporcini is a vampiric mushroom wall that bites the zombies in order to regene
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]   |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Vamporcini is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it absorbs the health of zombies in a 3x3 area when placed, which it then converts into its own health to act as a wall.

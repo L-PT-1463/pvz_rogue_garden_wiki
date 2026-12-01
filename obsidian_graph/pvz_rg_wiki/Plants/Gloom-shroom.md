@@ -7,7 +7,7 @@ Gloom-shroom is a mushroom that fires a cloud of spores in the area surrounding 
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Gloom-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it is a [[Fume-shroom]] evolution that attacks in a 3x3 area, dealing damage to all zombies caught in its spore cloud.

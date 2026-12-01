@@ -9,7 +9,7 @@ Shadow Peashooter is a straight-shooter that shoots shadow peas at the zombies, 
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Shadow Peashooter is an official Plants vs Zombies plant that made its debut in Plants vs Zombies 2, where it's a "gemium" shadow variant of the [[Peashooter]] that shoots piercing stalling lasers when powered.

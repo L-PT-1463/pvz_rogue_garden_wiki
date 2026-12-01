@@ -7,7 +7,7 @@ Maypop Mechanic is a shooter plant that fires cogs at zombies in front and behin
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]             |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Maypop Mechanic is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it fires gears into its lane or neighbouring lanes that stop in place to damage groups of zombies.

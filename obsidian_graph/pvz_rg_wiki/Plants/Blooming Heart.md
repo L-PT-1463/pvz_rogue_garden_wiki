@@ -7,7 +7,7 @@ Blooming Heart is a lobber plant that increases its damage as it attacks the zom
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]        |
 | :---------------- | ------------------------------------------------------ |
 | Power Mint family | ![[arma-mint_family.png\|53]]<br>[[Arma-mint Familiy]] |
-| Tribes            | [[Flower Tribe]]                                       |
+| Tribes            | [[Flower Tribe\|Flower]]                               |
 ## Origins
 
 Blooming Heart is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it attacks zombies, imposing a stat that increases the damage that zombie takes from all Blooming Hearts.

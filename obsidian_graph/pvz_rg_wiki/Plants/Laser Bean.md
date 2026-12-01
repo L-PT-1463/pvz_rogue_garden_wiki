@@ -7,7 +7,7 @@ Laser Bean is a straight-shooter plant that fires a piercing laser at the zombie
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]             |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                          |
+| Tribes            | [[Bean Tribe\|Bean]]                                    |
 ## Origins
 
 Laser Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it fires weak lasers at the zombies that can pierce through the entire lane.

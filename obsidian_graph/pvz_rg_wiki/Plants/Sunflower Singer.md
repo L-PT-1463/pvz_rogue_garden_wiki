@@ -7,7 +7,7 @@ Sunflower Singer is a supporting plant that generates sun and buffs other plants
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Sunflower Singer is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it acts as a sun producer and buffs the attack of plants around it.

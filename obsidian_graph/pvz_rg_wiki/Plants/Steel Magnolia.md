@@ -7,7 +7,7 @@ Steel Magnolia is a flower that powers the health of nearby plants.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]         |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Steel Magnolia is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it increases the health of nearby plants when planted.

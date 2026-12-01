@@ -7,7 +7,7 @@ Admiral Navy Bean is a ranged attacker plant that makes more attacks when more p
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]] |
 | :---------------- | --------------------------------------------- |
 | Power Mint family | ![[missing_image.png\|53]]                    |
-| Tribes            | [[Bean Tribe]]                                |
+| Tribes            | [[Bean Tribe\|Bean]]                          |
 ## Origins
 
 Admiral Navy Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it damages the zombie hero every time a bean is played.

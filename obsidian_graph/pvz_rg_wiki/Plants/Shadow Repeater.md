@@ -9,7 +9,7 @@ Shadow Repeater is a straight-shooter that shoots two shadow peas at a time at t
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Shadow Repeater is a new Rogue Garden universe plant, created for PvZ Lawnmaggedon, as an elemental counterpart of the [[Repeater]], allowing the [[Shadow Peashooter]] mutation to be more viable.

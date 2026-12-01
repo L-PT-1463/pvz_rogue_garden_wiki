@@ -7,7 +7,7 @@ Electro-flower Singer is a supporting plant that generates sun and buffs other p
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]           |
 | :---------------- | ----------------------------------------------------- |
 | Power Mint family | ![[fila-mint_family.png\|53]]<br>[[Fila-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                      |
+| Tribes            | [[Flower Tribe\|Flower]]                              |
 ## Origins
 
 Electro-flower Singer is an official Plants vs Zombie plant that made its debut in the fourth Chinese beta of Plants vs Zombies 3, where it acts as a sun producer that buffs the attack of plants around it, and becomes more effective while in an electric grid.

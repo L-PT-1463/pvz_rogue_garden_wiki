@@ -7,7 +7,7 @@ Dandelion Weed is a melee plant that attacks all tiles around itself with an exp
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[bombard-mint_family.png\|53]]<br>[[Bombard-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Dandelion Weed is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Online, the discontinued China-exclusive game. It attacks zombies by creating explosions in the 3x3 area arond itself.

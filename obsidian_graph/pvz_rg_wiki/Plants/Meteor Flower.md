@@ -7,7 +7,7 @@ Meteor Flower is a ranged plant that sends meteors down onto the zombies.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]           |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[pepper-mint_family.png\|53]]<br>[[Pepper-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Meteor Flower is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it calls meteors down onto the zombies, which leave behind a patch of fire.

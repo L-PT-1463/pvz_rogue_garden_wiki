@@ -7,7 +7,7 @@ Jugger-nut is a heavily armoured protective barrier plant that blocks the advanc
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                                   |
+| Tribes            | [[Nut Tribe\|Nut]]                                              |
 ## Origins
 
 Jugger-nut is an official Plants vs Zombie plant that made its debut in Graden Warfare as a power under the Iron Maiden name. It was later added to Plants vs Zombies Heroes, where it is called Jugger-nut, and features the Armoured trait to reduce damage taken.

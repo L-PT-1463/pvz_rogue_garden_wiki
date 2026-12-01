@@ -7,7 +7,7 @@ Icy Currant is a plant that creates freezing currents of wind by connecting to o
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                           |
+| Tribes            | [[Berry Tribe\|Berry]]                                    |
 ## Origins
 
 Icy Currant is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it acts exactly like [[Electric Currant]], connecting to other Icy Currants horizontally or vertically to create currents of freezing wind that chill zombies on those tiles.

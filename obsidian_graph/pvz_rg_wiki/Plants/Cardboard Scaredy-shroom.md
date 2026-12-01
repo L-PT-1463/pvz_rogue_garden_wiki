@@ -7,7 +7,7 @@ Cardboard Scaredy-shroom is a straight-shooter standee that attacks zombies from
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]   |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Cardboard Scaredy-shroom  is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game.

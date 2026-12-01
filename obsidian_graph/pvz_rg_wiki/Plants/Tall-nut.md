@@ -7,7 +7,7 @@ Tall-nut is a tall defensive plant that blocks zombies that usually bypass other
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                                   |
+| Tribes            | [[Nut Tribe\|Nut]]                                              |
 ## Origins
 
 Tall-nut is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it serves as a strong wall plant that counters the [[Pole Vaulting Zombie]] and [[Dolphin Rider Zombie]].

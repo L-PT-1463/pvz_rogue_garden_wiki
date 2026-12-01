@@ -7,7 +7,7 @@ Black-Eyed Pea is a melee plant that counters zombie tricks by becoming stronger
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Pea Tribe]], [[Bean Tribe]]                               |
+| Tribes            | [[Pea Tribe\|Pea]], [[Bean Tribe\|Pea]]                     |
 ## Origins
 
 Black-Eyed Pea is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it gains a stat buff when a zombie trick is played.

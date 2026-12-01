@@ -7,7 +7,7 @@ Pod Fighter is a flying plant that shoots peas down its lane.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Pea]]                                          |
 ## Origins
 
 Pod Fighter is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it makes a bonus attack when a plant is planted next to it.

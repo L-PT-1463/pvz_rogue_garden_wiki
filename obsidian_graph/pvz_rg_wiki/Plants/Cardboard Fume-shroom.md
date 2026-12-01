@@ -7,7 +7,7 @@ Cardboard Fume-shroom is a standee that fires a cloud of spores, hitting all zom
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]         |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Cardboard Fume-shroom is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game.

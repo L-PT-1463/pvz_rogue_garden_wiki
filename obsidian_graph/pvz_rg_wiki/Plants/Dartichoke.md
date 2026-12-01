@@ -7,7 +7,7 @@ Dartichoke is a sharp shooting plant that targets the biggest threat in its lane
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]       |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Dartichoke is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it fires strong projectiles targeted at specific high-threat zombies, before needing to recharge.

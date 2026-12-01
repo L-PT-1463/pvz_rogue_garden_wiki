@@ -7,7 +7,7 @@ Shine Vine is a vine plant that buffs sun production.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Shine Vine is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is a vine plant that can be placed on another, increasing its sun production while producing a little sun itself. It also has a weak stunning attack it makes at zombies in melee range.

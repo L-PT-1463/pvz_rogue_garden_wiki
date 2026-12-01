@@ -7,7 +7,7 @@ Mushroom Ringleader is an attacking mushroom that gains in power the more plants
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Mushroom Ringleader is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it gains damage based on the number of plants in the garden when it is planted.
@@ -37,7 +37,7 @@ Almanac entry.
 
 Mushroom Ringleader is a regular plant from the [[Dark Ages]], exclusive to [[Mushroom Grotto]] gardens.
 
-It shoots a mushroom down its lane, making a Straight attack if there is a zombie in range. This attack deals more damage the more [[Mushroom Tribe]] plants are in the garden.
+It shoots a mushroom down its lane, making a Straight attack if there is a zombie in range. This attack deals more damage the more [[Mushroom Tribe|Mushrooms]] are in the garden.
 ### Almanac
 
 Almanac entry.

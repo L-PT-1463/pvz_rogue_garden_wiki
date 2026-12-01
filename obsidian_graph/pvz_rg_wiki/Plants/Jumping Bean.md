@@ -7,7 +7,7 @@ Jumping Bean is a heavy melee plant that knocks zombies back.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Jumping Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it bounces a zombie back to the zombie hand when played.

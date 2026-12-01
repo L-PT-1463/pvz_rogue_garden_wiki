@@ -7,7 +7,7 @@ Cardboard Wall-nut is a protective barrier standee that blocks the advance of th
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                                   |
+| Tribes            | [[Nut Tribe\|Nut]]                                              |
 ## Origins
 
 Cardboard Wall-nut is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game.

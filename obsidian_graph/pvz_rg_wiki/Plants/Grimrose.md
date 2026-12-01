@@ -7,7 +7,7 @@ Grimrose is a shadow plant that opens portals at a distance to pull zombies into
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Grimrose is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it's a single-use shadow plant that produces one dark portal at a distance to pull zombies away, or up to three portals when powered.

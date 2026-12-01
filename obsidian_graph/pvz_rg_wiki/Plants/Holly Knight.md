@@ -7,7 +7,7 @@ Holly Knight is a wall plant that fires weaker walls at the zombies.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]      |
 | :---------------- | ------------------------------------------------------ |
 | Power Mint family | ![[arma-mint_family.png\|53]]<br>[[Arma-mint Familiy]] |
-| Tribes            | [[Berry Tribe]]                                        |
+| Tribes            | [[Berry Tribe\|Berry]]                                 |
 ## Origins
 
 Holly Knight is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts as a counter-attacking wall, and can fire projectiles that serve as weak walls.

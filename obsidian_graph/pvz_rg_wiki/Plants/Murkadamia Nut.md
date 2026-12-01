@@ -7,7 +7,7 @@ Murkadamia Nut is a shadow wall plant that can regenerate and attack zombies whe
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]           |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                               |
+| Tribes            | [[Nut Tribe\|Nut]]                                          |
 ## Origins
 
 Murkadamia Nut is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts as a weak wall, that when powered can regenerate and attacks zombies as it is eaten.

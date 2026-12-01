@@ -7,7 +7,7 @@ Twin Sunflower is a supporting plant that generates a lot of sun.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Twin Sunflower is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it is an evolution of the [[Sunflower]] and simply produces twice as much sun.

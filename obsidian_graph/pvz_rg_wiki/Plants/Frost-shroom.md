@@ -7,7 +7,7 @@ Frost-shroom is a mushroom that fires a cloud of cold spores, hitting all zombie
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                        |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                              |
 ## Origins
 
 Frost-shroom is based on the official plant Icy Fume-shroom, debuted in the China-exclusive game Plants vs Zombies: Social Edition. It behaves exactly like [[Fume-shroom]] but chills zombies.

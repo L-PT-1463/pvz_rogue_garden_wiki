@@ -7,7 +7,7 @@ Volt Snapdragon is a ranged plant that fires explosive balls of electricity at t
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]         |
 | :---------------- | ----------------------------------------------------- |
 | Power Mint family | ![[fila-mint_family.png\|53]]<br>[[Fila-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                      |
+| Tribes            | [[Flower Tribe\|Flower]]                              |
 ## Origins
 
 Volt Snapdragon in the Rogue Garden universe is a combination of two official plants, those being Volt Snapdragon from Plants vs Zombies 2, from which it takes its name and appearance, and Thunder Snapdragon from PvZ 2 China, from which it takes its attack.

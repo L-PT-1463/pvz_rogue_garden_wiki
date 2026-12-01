@@ -7,7 +7,7 @@ Cosmic Pea is a straight shooter plant that harnesses the powers of the cosmos.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Nut]]                                          |
 ## Origins
 
 Cosmic Pea is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a pea plant that conjures a Pea, granting it double-strike.
@@ -41,7 +41,7 @@ Cosmic Pea is a regular plant from [[ZCorp IST Headquarters]].
 
 It shoots cosmic peas down its lane, making a *[[Double-Strike]]* Straight attack if there is a zombie in range.
 
-While in [[ZCorp IST Headquarters]], if a [[Time Twist]] event takes place, Cosmic Pea turns into a random [[Pea Tribe]] plant. That plant's attacks gain *[[Double-Strike]]*.
+While in [[ZCorp IST Headquarters]], if a [[Time Twist]] event takes place, Cosmic Pea turns into a random [[Pea Tribe|Pea]]. That plant's attacks gain *[[Double-Strike]]*.
 ### Almanac
 
 Almanac entry.

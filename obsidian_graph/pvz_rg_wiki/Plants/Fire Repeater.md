@@ -7,7 +7,7 @@ Fire Repeater is a straight-shooter that shoots two burning peas at a time at th
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]       |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[pepper-mint_family.png\|53]]<br>[[Pepper-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                             |
+| Tribes            | [[Pea Tribe\|Pea]]                                        |
 ## Origins
 
 Fire Repeater is a new Rogue Garden universe plant, created for PvZ Lawnmaggedon, as an elemental counterpart of the [[Repeater]], allowing the [[Fire Pea]] mutation to be more viable.

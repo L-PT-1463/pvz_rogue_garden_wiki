@@ -7,7 +7,7 @@ Dandelion Bomber is a ranged plant that fires seed bombs at the zombies.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[bombard-mint_family.png\|53]]<br>[[Bombard-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Dandelion Bomber is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it fires explosive seed bombs down its lane and neighbouring lanes. 

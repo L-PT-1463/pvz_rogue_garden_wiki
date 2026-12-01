@@ -6,7 +6,7 @@ Imp is a small zombie that tends to be thrown into the lawn.
 
 | Class  | ![[sneaky_class.png\|53]]<br>[[Sneaky Class]] |
 | :----- | --------------------------------------------- |
-| Tribes | [[Imp Tribe]]                                 |
+| Tribes | [[Imp Tribe\|Imp]]                            |
 ## Origins
 
 Imp is an official Plants vs Zombie zombie that made its debut in the first Plants vs Zombies game, where it is a weaker but fast-eating zombie that is launched into the player's defences by a [[Gargantuar]].

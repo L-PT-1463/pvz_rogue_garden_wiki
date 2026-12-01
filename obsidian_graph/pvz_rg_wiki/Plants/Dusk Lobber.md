@@ -7,7 +7,7 @@ Dusk Lobber is a shadow plant that lobs explosive flower buds at the zombies.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Dusk Lobber is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it's a shadow plant, that fires explosive buds in its lane and, when powered, neighbouring lanes.

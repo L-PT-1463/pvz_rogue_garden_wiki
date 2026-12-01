@@ -7,7 +7,7 @@ Lil' Buddy is a helpless healing bud.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]               |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Lil' Buddy is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a free plant that heals the plant hero when played.

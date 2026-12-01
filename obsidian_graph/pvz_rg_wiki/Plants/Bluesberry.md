@@ -7,7 +7,7 @@ Bluesberry is a ranged plant that attacks with its saxophone.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]] |
 | :---------------- | ----------------------------------------------- |
 | Power Mint family | ![[missing_image.png\|53]]                      |
-| Tribes            | [[Berry Tribe]]                                 |
+| Tribes            | [[Berry Tribe\|Berry]]                          |
 ## Origins
 
 Bluesberry is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where once planted it makes a free attack at any zombie.

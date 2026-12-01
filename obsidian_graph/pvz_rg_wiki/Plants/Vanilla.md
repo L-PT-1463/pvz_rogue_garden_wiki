@@ -7,7 +7,7 @@ Vanilla is a ranged plant with a short-range melee attack.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]] |
 | :---------------- | --------------------------------------------- |
 | Power Mint family | ![[missing_image.png\|53]]                    |
-| Tribes            | [[Flower Tribe]]                              |
+| Tribes            | [[Flower Tribe\|Flower]]                      |
 ## Origins
 
 Vanilla is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a basic trait-less plant.

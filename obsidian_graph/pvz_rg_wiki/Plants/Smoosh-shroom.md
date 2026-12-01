@@ -7,7 +7,7 @@ Smoosh-shroom is a heavy metal melee shroom.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                          |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                                |
 ## Origins
 
 Smoosh-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a basic high stat plant.

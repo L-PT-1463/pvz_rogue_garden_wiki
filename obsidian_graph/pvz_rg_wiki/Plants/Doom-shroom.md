@@ -7,7 +7,7 @@ Doom-shroom is a lawn-level threat that vaporizes incoming zombie hordes in an i
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[bombard-mint_family.png\|53]]<br>[[Bombard-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                          |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                                |
 ## Origins
 
 Doom-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it acts as a single-use board clearer unlocked in the Night levels.

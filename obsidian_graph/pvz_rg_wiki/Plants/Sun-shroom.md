@@ -9,7 +9,7 @@ Sun-shroom is a weak sun producing mushrooms that grows larger after a while to 
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                       |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                             |
 ## Origins
 
 Sun-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it serves as the nighttime sun producer, being cheaper than [[Sunflower]] but worse at first.

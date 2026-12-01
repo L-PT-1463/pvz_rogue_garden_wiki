@@ -7,7 +7,7 @@ Elderberry is an gargantuan ranged attacker that shoots high voltage electricity
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]           |
 | :---------------- | ----------------------------------------------------- |
 | Power Mint family | ![[fila-mint_family.png\|53]]<br>[[Fila-mint Family]] |
-| Tribes            | [[Flower Tribe]], [[Berry Tribe]]                     |
+| Tribes            | [[Flower Tribe\|Flower]], [[Berry Tribe\|Berry]]      |
 ## Origins
 
 Elderberry is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is an evolution plant that can gain damage and makes a piercing attack.

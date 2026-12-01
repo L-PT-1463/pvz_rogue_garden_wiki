@@ -7,7 +7,7 @@ Tupistra Stalker is a melee attack that shoots leaves down at the zombies.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]           |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Tupistra Stalker is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it springs from the ground to rain sharp leaves down on the zombies.

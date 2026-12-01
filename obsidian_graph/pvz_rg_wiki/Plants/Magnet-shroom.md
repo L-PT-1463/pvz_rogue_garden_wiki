@@ -7,7 +7,7 @@ Magnet-shroom is a mushroom that attracts metallic objects from the zombies in r
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]         |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Magnet-shroom is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it removes metallic objects from zombies.

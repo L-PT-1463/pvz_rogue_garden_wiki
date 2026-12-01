@@ -7,7 +7,7 @@ Metal Petal is a defensive sun producer.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]              |
 | :---------------- | -------------------------------------------------------- |
 | Power Mint family | ![[enlighten-mint.png\|53]]<br>[[Enlighten-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                         |
+| Tribes            | [[Flower Tribe\|Flower]]                                 |
 ## Origins
 
 Metal Petal is an official Plants vs Zombie plant that made its debut in Garden Warfare as an armoured variant of the [[Sunflower]].

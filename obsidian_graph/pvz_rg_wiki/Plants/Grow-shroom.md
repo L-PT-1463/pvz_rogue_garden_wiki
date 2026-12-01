@@ -7,7 +7,7 @@ Grow-shroom
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]       |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                        |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                              |
 ## Origins
 
 Grow-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where once placed it increases the stats of another plant.

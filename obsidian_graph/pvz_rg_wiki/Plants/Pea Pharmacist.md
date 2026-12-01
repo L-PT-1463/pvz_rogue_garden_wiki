@@ -7,7 +7,7 @@ Pea Pharmacist is a ranged attacker that plants peashooters.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Flower Tribe]], [[Pea Tribe]]                             |
+| Tribes            | [[Flower Tribe\|Flower]], [[Pea Tribe\|Pea]]                |
 ## Origins
 
 Pea Pharmacist is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it throws potions which spawn different variations of [[Peashooter]].

@@ -7,7 +7,7 @@ Cardboard Threepeater is a straight-shooter standee that shoots peas at the zomb
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                               |
+| Tribes            | [[Pea Tribe\|Nut]]                                          |
 ## Origins
 
 Cardboard Threepeater is an official Plants vs Zombie plant from the I, Zombie mini-game in the first Plants vs Zombies game.

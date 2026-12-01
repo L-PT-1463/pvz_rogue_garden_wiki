@@ -7,7 +7,7 @@ Electric Peashooter is a straight-shooter that shoots electric peas at the zombi
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]   |
 | :---------------- | ----------------------------------------------------- |
 | Power Mint family | ![[fila-mint_family.png\|53]]<br>[[Fila-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                         |
+| Tribes            | [[Pea Tribe\|Pea]]                                    |
 ## Origins
 
 Electric Peashooter is an official Plants vs Zombies plant that made its debut in Plants vs Zombies 2, where it's a premium variant of the [[Peashooter]] that shoots electric bolts.

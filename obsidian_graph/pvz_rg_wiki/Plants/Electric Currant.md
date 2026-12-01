@@ -7,7 +7,7 @@ Electric Currant is a plant that creates damaging currents of electricity by con
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]     |
 | :---------------- | ----------------------------------------------------- |
 | Power Mint family | ![[fila-mint_family.png\|53]]<br>[[Fila-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                       |
+| Tribes            | [[Berry Tribe\|Berry]]                                |
 ## Origins
 
 Electric Currant is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it could connect to other Electric Currants horizontally or vertically to create currents of electricity that damage zombies on those tiles.

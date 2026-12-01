@@ -7,7 +7,7 @@ Wild Berry is a ranged attacker that moves wildly between lanes.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]] |
 | :---------------- | ----------------------------------------------- |
 | Power Mint family | ![[missing_image.png\|53]]                      |
-| Tribes            | [[Berry Tribe]]                                 |
+| Tribes            | [[Berry Tribe\|Berry]]                          |
 ## Origins
 
 Wild Berry is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it moves to a random lane when planted.

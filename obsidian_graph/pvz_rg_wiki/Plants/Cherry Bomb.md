@@ -7,7 +7,7 @@ Cherry Bomb is an instant-use explosive plant.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[bombard-mint_family.png\|53]]<br>[[Bombard-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                             |
+| Tribes            | [[Berry Tribe\|Cherry]]                                     |
 ## Origins
 
 Cherry Bomb is an official Plants vs Zombie plant that made its debut in the first Plants vs Zombies game, where it explodes in a 3x3 area, dealing heavy damage to all zombies caught in the explosion.

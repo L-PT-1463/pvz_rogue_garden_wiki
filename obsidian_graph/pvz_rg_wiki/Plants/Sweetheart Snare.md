@@ -7,7 +7,7 @@ Sweetheart Snare is a melee plant that pricks at the zombies passing through it 
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]             |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|\|Flower]]                              |
 ## Origins
 
 Sweetheart Snare is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is ignored by zombies and damages and slows them as they traverse its tile.

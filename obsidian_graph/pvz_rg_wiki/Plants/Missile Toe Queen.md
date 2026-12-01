@@ -7,7 +7,7 @@ Missile Toe Queen is a frosty artillery that shoots powerful strikes of ice at t
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
 Missile Toe Queen is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is a manual plant that shoots freezing strikes at the zombies for high damage and chill.

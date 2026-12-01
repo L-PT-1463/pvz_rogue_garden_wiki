@@ -7,7 +7,7 @@ Goo Peashooter
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Pea Tribe]]                                       |
+| Tribes            | [[Pea Tribe\|Pea]]                                  |
 ## Origins
 
 Goo Peashooter is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it shoots poisoning peas that ignore armour.

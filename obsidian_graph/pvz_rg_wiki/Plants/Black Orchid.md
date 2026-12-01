@@ -7,7 +7,7 @@ Black Orchid is a ranged plant that shoots gravitational spheres at the zombies.
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]         |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[conceal-mint_family.png\|53]]<br>[[Conceal-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Black Orchid is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it fires gravity balls at the zombies, damaging them and sucking them into its lane.

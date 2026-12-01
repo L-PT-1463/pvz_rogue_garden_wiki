@@ -7,7 +7,7 @@ Three-nut is a hybrid wall and attacker with an extra head.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Pea Tribe]], [[Nut Tribe]]                                    |
+| Tribes            | [[Pea Tribe\|Pea]], [[Nut Tribe\|Nut]]                          |
 ## Origins
 
 Three-nut is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it makes the attack value of any newly placed plant be 3.

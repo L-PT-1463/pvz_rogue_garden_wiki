@@ -7,7 +7,7 @@ Spring Bean is a small melee plant that pushes one zombie at a time back.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[contain-mint_family.png\|53]]<br>[[Contain-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Spring Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts as a weak staller that can push one zombie back a couple of tiles before having to rest.

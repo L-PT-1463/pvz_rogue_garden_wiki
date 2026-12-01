@@ -7,7 +7,7 @@ Spore-shroom is a mushroom that lobs spores at the zombies to turn transform the
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]     |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Spore-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where upon vanquishing a zombie with its lobbed projectile spawns a Spore-shroom.

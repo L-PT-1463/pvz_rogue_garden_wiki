@@ -7,7 +7,7 @@ Lima-Pleurodon is an amphibious prehostoric bean stalk that shoots beans.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Lima-Pleurodon is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it shuffles a Magical Beanstalk into the player's deck whenever the player draws a card.

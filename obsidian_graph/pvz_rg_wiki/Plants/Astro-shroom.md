@@ -7,7 +7,7 @@ Astro-shroom is a ranged mushroom that attacks the zombies when new plants join 
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]        |
 | :---------------- | ------------------------------------------------------ |
 | Power Mint family | ![[arma-mint_family.png\|53]]<br>[[Arma-mint Familiy]] |
-| Tribes            | [[Mushroom Tribe]]                                     |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                           |
 ## Origins
 
 Astro-shroom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it attacks the zombie hero every time a plant is planted.

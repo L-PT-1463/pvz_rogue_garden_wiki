@@ -7,7 +7,7 @@ Blastberry Vine is a long-ranged vine that fires explosive berry clusters at the
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]        |
 | :---------------- | ------------------------------------------------------ |
 | Power Mint family | ![[arma-mint_family.png\|53]]<br>[[Arma-mint Familiy]] |
-| Tribes            | [[Berry Tribe]]                                        |
+| Tribes            | [[Berry Tribe\|Berry]]                                 |
 ## Origins
 
 Blastberry Vine is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is a vine plant, which can be placed on the same tile as another plant, and attacks the zombies with a wide-spread cluster of explosive berries.

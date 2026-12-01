@@ -7,7 +7,7 @@ Goop-shroom is a mushroom that fires a cloud of goopy gases that slow zombies do
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]         |
 | :---------------- | --------------------------------------------------- |
 | Power Mint family | ![[ail-mint_family.png\|53]]<br>[[Ail-mint Family]] |
-| Tribes            | [[Mushroom Tribe]]                                  |
+| Tribes            | [[Mushroom Tribe\|Mushroom]]                        |
 ## Origins
 
 Goop-shroom is an official Plants vs Zombie plant that made its debut in Garden Warfare, where it is a potted plant that fires goop that slows and damages zombies.

@@ -7,7 +7,7 @@ Ice Bloom is an instant use icy flower that freezes entire zombie waves.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]             |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[winter-mint_family.png\|53]]<br>[[Winter-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                          |
+| Tribes            | [[Flower Tribe\|Flower]]                                  |
 ## Origins
 
  Ice Bloom is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts as a successor to [[Ice-shroom]], freezing all zombies in the garden and turning the weaker zombies into ice blocks.

@@ -7,7 +7,7 @@ Primal Umbrella Leaf is a support plant that protects other plants from threats 
 | Class             | ![[mega-grow_class.png\|53]]<br>[[Mega-grow Class]]             |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                                |
+| Tribes            | [[Flower Tribe\|Flower]]                                        |
 ## Origins
 
 Primal Umbrella Leaf is based on the [[Umbrella Leaf]], an official plant that made its debut in the first Plants vs Zombies game. More specifically, Primal Umbrella Leaf takes after Umbrella Leaf's visual design in Plants vs Zombies Heroes, with the purple flower on its head.

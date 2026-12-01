@@ -7,7 +7,7 @@ Bloomerang is a straight-shooter plant that fires boomerangs at the zombies, ret
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]             |
 | :---------------- | ------------------------------------------------------- |
 | Power Mint family | ![[spear-mint_family.png\|53]]<br>[[Spear-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                        |
+| Tribes            | [[Flower Tribe\|Flower]]                                |
 ## Origins
 
 Bloomerang is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts fires boomerangs that can hit up to three zombies or obstacles before returning to the Bloomerang, dealing damage a second time.

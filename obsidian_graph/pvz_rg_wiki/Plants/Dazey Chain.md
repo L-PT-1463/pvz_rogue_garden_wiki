@@ -7,7 +7,7 @@ Dazey Chain is a cluster of flowers that shoot petals and pollens at the zombies
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[contain-mint_family.png\|53]]<br>[[Contain-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Dazey Chain is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is a three-stage straight shooter that releases slowing clouds.

@@ -7,7 +7,7 @@ Smackadamia is a hovering nut that increase the health of other plants.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]         |
 | :---------------- | --------------------------------------------------------- |
 | Power Mint family | ![[comple-mint_family.png\|53]]<br>[[Comple-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                             |
+| Tribes            | [[Nut Tribe\|Nut]]                                        |
 ## Origins
 
 Smackadamia is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it increases the health of all nuts when it is planted.
@@ -39,7 +39,7 @@ Smackadamia is a regular *[[Aerial]]* plant from the [[Pirate's Beach]].
 
 It attacks the tile directly in front of itself, making a Straight *[[Knockback]]* attack if there is a zombie in range.
 
-At the start of the first turn, Smackadamia increases the health of all [[Nut Tribe]] plants.
+At the start of the first turn, Smackadamia increases the health of all [[Nut Tribe|Nuts]].
 ### Almanac
 
 Almanac entry.

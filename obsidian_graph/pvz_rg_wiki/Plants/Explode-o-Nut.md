@@ -7,7 +7,7 @@ Explode-o-Nut is an explosive wall that bursts when eaten.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]           |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[bombard-mint_family.png\|53]]<br>[[Bombard-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                               |
+| Tribes            | [[Nut Tribe\|Nut]]                                          |
 ## Origins
 
 Explode-o-Nut is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it acts exactly like [[Wall-nut]], but explodes when vanquished.

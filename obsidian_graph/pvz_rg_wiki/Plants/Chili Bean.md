@@ -7,7 +7,7 @@ Chili Bean is a single-use plant that when consumed makes zombies fart.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[contain-mint_family.png\|53]]<br>[[Contain-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Chili Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where after being eaten it kills the zombie and stuns the rest of the lane.

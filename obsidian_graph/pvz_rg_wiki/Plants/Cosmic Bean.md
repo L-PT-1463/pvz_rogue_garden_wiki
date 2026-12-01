@@ -7,7 +7,7 @@ Cosmic Bean is a straight shooting bean that harnesses the powers of the cosmos.
 | Class             | ![[smarty_class.png\|53]]<br>[[Smarty Class]]               |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enchant-mint_family.png\|53]]<br>[[Enchant-mint Family]] |
-| Tribes            | [[Bean Tribe]]                                              |
+| Tribes            | [[Bean Tribe\|Bean]]                                        |
 ## Origins
 
 Cosmic Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it conjures a bean that gains the team-up trait.
@@ -39,7 +39,7 @@ Cosmic Bean is a regular plant from [[ZCorp IST Headquarters]].
 
 It shoots a cosmic projectile down its lane, making a straight attack if there is a zombe in range.
 
-When vanquished, Cosmic Bean turns into a random [[Bean Tribe]] plant.
+When vanquished, Cosmic Bean turns into a random [[Bean Tribe|Bean]].
 
 While in [[ZCorp IST Headquarters]], if a [[Time Twist]] event takes place, Cosmic Bean splits apart, disappearing from its own tile but creating two new Cosmic Beans on available tiles of the garden. It only does this if there is at least one available tile. This does not trigger "When vanquished" abilities.
 ### Almanac

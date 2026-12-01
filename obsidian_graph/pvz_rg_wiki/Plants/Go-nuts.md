@@ -7,7 +7,7 @@ Go-nuts are defensive support plants that buffs protectors.
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]               |
 | :---------------- | --------------------------------------------------------------- |
 | Power Mint family | ![[reinforce-mint_family.png\|53]]<br>[[Reinforce-mint Family]] |
-| Tribes            | [[Nut Tribe]], [[Flower Tribe]]                                 |
+| Tribes            | [[Nut Tribe\|Nut]], [[Flower Tribe\|Flower]]                    |
 ## Origins
 
 Go-nuts are an official Plants vs Zombie plant that made their debut in Plants vs Zombies Heroes, where it buffs the attack of all plants with team-up every time a plant with team-up is played.

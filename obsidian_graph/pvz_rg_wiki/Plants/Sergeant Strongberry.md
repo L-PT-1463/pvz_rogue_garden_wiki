@@ -7,7 +7,7 @@ Sergeant Strongberry is a plant that damages zombies when berries attack.
 | Class             | ![[kabloom_class.png\|53]]<br>[[Kabloom Class]]             |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enforce-mint_family.png\|53]]<br>[[Enforce-mint Family]] |
-| Tribes            | [[Berry Tribe]]                                             |
+| Tribes            | [[Berry Tribe\|Berry]]                                      |
 ## Origins
 
 Sergeant Strongberry is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it damages zombies hurt by other berries.
@@ -39,7 +39,7 @@ Sergeant Strongberry is a regular plant from the [[Steam City]], [[Lost City]] a
 
 It makes a Straight attack at the tile directly in front of itself.
 
-When a [[Berry Tribe]] plant, other than a Sergeant Strongberry, deals damage to a zombie. Sergeant Strongberry makes a Ground attack at said zombie.
+When a [[Berry Tribe|Berry]], other than a Sergeant Strongberry, deals damage to a zombie. Sergeant Strongberry makes a Ground attack at said zombie.
 ### Almanac
 
 Almanac entry.

@@ -7,7 +7,7 @@ Pismashio
 | Class             | ![[guardian_class.png\|53]]<br>[[Guardian Class]]           |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[appease-mint_family.png\|53]]<br>[[Appease-mint Family]] |
-| Tribes            | [[Nut Tribe]]                                               |
+| Tribes            | [[Nut Tribe\|Nut]]                                          |
 ## Origins
 
 Pismashio is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a high-health basic plant.

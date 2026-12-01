@@ -7,7 +7,7 @@ Witch Hazel is a magic plant that turns zombies into mushrooms.
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[enchant-mint_family.png\|53]]<br>[[Enchant-mint Family]] |
-| Tribes            | [[Flower Tribe]]                                            |
+| Tribes            | [[Flower Tribe\|Flower]]                                    |
 ## Origins
 
 Witch Hazel is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it turns zombies into Puff-shrooms after a long cooldown.

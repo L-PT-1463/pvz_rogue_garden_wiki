@@ -7,7 +7,7 @@ Forget-me-nuts
 | Class             | ![[solar_class.png\|53]]<br>[[Solar Class]]                 |
 | :---------------- | ----------------------------------------------------------- |
 | Power Mint family | ![[contain-mint_family.png\|53]]<br>[[Contain-mint Family]] |
-| Tribes            | [[Flower Tribe]], [[Nut Tribe]]                             |
+| Tribes            | [[Flower Tribe\|Flower]], [[Nut Tribe\|Nut]]                |
 ## Origins
 
 Forget-me-nuts is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it increases the cost of zombie tricks.
