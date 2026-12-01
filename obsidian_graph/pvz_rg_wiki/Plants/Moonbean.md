@@ -40,6 +40,8 @@ Almanac entry.
 Moonbean is a regular plant from the [[Dark Ages]], [[Neon Carnival]], [[ZCorp IST Headquarters]], and [[Far Future]], where it is exclusive to [[Moon Base Z]] gardens.
 
 It fires a moonbeam at the tile directly in front of itself, making a Straight [[Pierce]] attack if there is a zombie in range. When it attacks, it shadow-powers other tiles in its lane for the remainder of that turn.
+
+If Moonbean vanquishes a zombie with its attack and the tile that zombie was on is available, it creates a [[Magical Beanstalk]] on that tile.
 ### Almanac
 
 Almanac entry.

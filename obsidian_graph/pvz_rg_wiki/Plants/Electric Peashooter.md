@@ -37,7 +37,7 @@ Almanac entry.
 
 Electric Peashooter is a regular plant from the [[Far Future]].
 
-It fires electric peas down its lane, making a Straight *[[Strike-through]]* attack if there is a zombie in range. As the projectile advances, if it enters the same column as a zombie on a neighbouring lane, it switches to that tile before continuing.
+It fires electric peas down its lane, making a Straight *[[Strikethrough]]* attack if there is a zombie in range. As the projectile advances, if it enters the same column as a zombie on a neighbouring lane, it switches to that tile before continuing.
 ### Almanac
 
 Almanac entry.

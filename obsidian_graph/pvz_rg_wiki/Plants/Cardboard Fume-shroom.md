@@ -15,7 +15,7 @@ Cardboard Fume-shroom is an official Plants vs Zombie plant from the I, Zombie m
 
 Cardboard Fume-shroom is a regular plant from the [[Training Grounds]].
 
-It fires fumes at a limited range, making a Straight *[[Pierce]]* and *[[Strike-through]]* attack if there are zombies in range.
+It fires fumes at a limited range, making a Straight *[[Pierce]]* and *[[Strikethrough]]* attack if there are zombies in range.
 ### Almanac
 
 Almanac entry.

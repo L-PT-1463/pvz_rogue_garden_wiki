@@ -49,7 +49,7 @@ Almanac entry.
 
 Spikeweed is a standalone spawned melee plant.
 
-When picked from plant selection, a Spikeweed is planted on a random spot of the lawn and stay there until it is vanquished. Spikeweed deals damage to all zombies that walk on top of it.
+A Spikeweed appears on a random spot of the lawn and stay there until it is vanquished. Spikeweed deals damage to all zombies that walk on top of it.
 ### Almanac
 
 Almanac entry.

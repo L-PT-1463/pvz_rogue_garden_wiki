@@ -1,6 +1,6 @@
 # Marine Bean
 
-Marine Bean is a marine bean that is boosted by the presence of other marine plants.
+Marine Bean is a marine bean that is buffed by the presence of other marine plants.
 
 ![[missing_image.png|236]]
 
@@ -10,7 +10,7 @@ Marine Bean is a marine bean that is boosted by the presence of other marine pla
 | Tribes            | [[Bean Tribe]]                                |
 ## Origins
 
-Marine Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it gains a stat boost based on the number of amphibious plants on the garden.
+Marine Bean is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it gains a stat buff based on the number of amphibious plants on the garden.
 ## In PvZ: Rogue Garden
 
 Description of the plant in Rogue Garden
@@ -39,7 +39,7 @@ Marine Bean is a regular *[[Amphibious]]* plant from the [[Pirate's Beach]].
 
 It spits water down its lane, making a Straight attack if there is a zombie in range.
 
-Marine Bean's toughness and attack damage are boosted proportionally to the number of *[[Amphibious]]* or *[[Aquatic]]* plants in the garden.
+Marine Bean's toughness and attack damage are buffed proportionally to the number of *[[Amphibious]]* or *[[Aquatic]]* plants in the garden.
 ### Almanac
 
 Almanac entry.

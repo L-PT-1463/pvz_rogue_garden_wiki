@@ -41,7 +41,7 @@ Chili Bean is a regular plant.
 
 It does not attack. If granted an attack, it farts, making a Straight *[[Pierce]]* attack at the 3x3 area around itself.
 
-If vanquished by a Munch attack, it makes a Straight *[[Pierce]]* and *[[Strike-through]]*, *[[Stun]]* attack down its lane.
+If vanquished by a Munch attack, it makes a Straight *[[Pierce]]* and *[[Strikethrough]]*, *[[Stun]]* attack down its lane.
 ### Almanac
 
 Almanac entry.

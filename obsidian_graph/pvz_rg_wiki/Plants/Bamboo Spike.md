@@ -39,7 +39,7 @@ Almanac entry.
 
 Bamboo Spike is a regular plant from the [[Kongfu Mausoleum]].
 
-It attacks the two tiles in front of it from below, making a Ground attack if there is a zombie in range.
+It attacks the 2 tiles in front of it from below, making a Ground attack if there is a zombie in range.
 ### Almanac
 
 Almanac entry.

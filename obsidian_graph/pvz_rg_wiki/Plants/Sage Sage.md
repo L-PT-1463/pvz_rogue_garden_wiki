@@ -1,6 +1,6 @@
 # Sage Sage
 
-Sage Sage is a meditative plant that boosts others with sun.
+Sage Sage is a meditative plant that buffs others with sun.
 
 ![[missing_image.png|236]]
 

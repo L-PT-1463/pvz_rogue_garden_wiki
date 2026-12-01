@@ -10,7 +10,7 @@ Sunflower Singer is a supporting plant that generates sun and buffs other plants
 | Tribes            | [[Flower Tribe]]                                         |
 ## Origins
 
-Sunflower Singer is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it acts as a sun producer and boosts the attack of plants around it.
+Sunflower Singer is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2 China, where it acts as a sun producer and buffs the attack of plants around it.
 
 Its microphone pole is inspired by the Zombies on Your Lawn music video from the first Plants vs Zombies game, while its mole is taken from its appearance in the fourth Chinese beta of Plants vs Zombies 3.
 ## In PvZ: Rogue Garden
@@ -41,7 +41,7 @@ Sunflower Singer is a regular plant from the [[Neon Carnival]].
 
 It does not attack. If granted an attack, it sings to release a soundwave down its lane, making a Straight attack if there is a zombie in range.
 
-Sunflower Singer boosts the damage of plants in a 3x3 area.
+Sunflower Singer buffs the damage of plants in a 3x3 area.
 
 If hit by a Munch attack, Sunflower Singer heals the zombie that bit it.
 ### Almanac

@@ -37,7 +37,7 @@ Almanac entry.
 
 Jack o' Lantern is a regular plant from the [[Dark Ages]].
 
-It spews fire at a limited range, making a Straight *[[Pierce]]* and * *[[Strike-through]]*, *[[Fire]]* attack if there is a zombie in range.
+It spews fire at a limited range, making a Straight *[[Pierce]]* and * *[[Strikethrough]]*, *[[Fire]]* attack if there is a zombie in range.
 ### Almanac
 
 Almanac entry.

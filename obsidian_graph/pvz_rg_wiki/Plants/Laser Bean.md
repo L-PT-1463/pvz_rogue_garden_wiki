@@ -37,7 +37,7 @@ Almanac entry.
 
 Laser Bean is a regular plant from the [[Far Future]].
 
-It fires a laser beam down its lane, making a Straight *[[Strike-through]]* attack if there is a zombie in range.
+It fires a laser beam down its lane, making a Straight *[[Strikethrough]]* attack if there is a zombie in range.
 ### Almanac
 
 Almanac entry.

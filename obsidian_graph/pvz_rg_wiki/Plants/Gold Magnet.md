@@ -1,6 +1,6 @@
 # Gold Magnet
 
-Magnet-shroom is a mushroom that attracts metallic objects from the zombies in range.
+Gold Magnet is a plant that attracts metallic currency in range.
 
 ![[missing_image.png|236]]
 

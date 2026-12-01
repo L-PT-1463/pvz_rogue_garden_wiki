@@ -37,7 +37,7 @@ Almanac entry.
 
 Fire Gourd is a regular plant from the [[Kongfu Mausoleum]].
 
-It spits fire at a limited range, making a Straight *[[Pierce]]* and *[[Strike-through]]*, *[[Fire]]* attack if there is a zombie in range.
+It spits fire at a limited range, making a Straight *[[Pierce]]* and *[[Strikethrough]]*, *[[Fire]]* attack if there is a zombie in range.
 ### Almanac
 
 Almanac entry.

@@ -37,7 +37,7 @@ Almanac entry.
 
 Goop-shroom is a regular plant from the [[Steam City]].
 
-It fires fumes at a limited range, making a Straight *[[Pierce]]* and *[[Strike-through]]*, *[[Stall]]* attack if there is a zombie in range. 
+It fires fumes at a limited range, making a Straight *[[Pierce]]* and *[[Strikethrough]]*, *[[Stall]]* attack if there is a zombie in range. 
 ### Almanac
 
 Almanac entry.

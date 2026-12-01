@@ -37,7 +37,7 @@ Almanac entry.
 
 Bloomerang is a regular plant from [[Old Wild Egypt]].
 
-It fires Straight *[[Pierce]]* and *[[Strike-through]]* attacks if there are zombies in range, firing boomerangs that return to Bloomerang after traversing five tiles or three zombies, whichever comes first, as long as the boomerang is not destroyed by a [[Shield (Type)]] armour, hitting zombies a second time.
+It fires Straight *[[Pierce]]* and *[[Strikethrough]]* attacks if there are zombies in range, firing boomerangs that return to Bloomerang after traversing five tiles or three zombies, whichever comes first, as long as the boomerang is not destroyed by a [[Shield (Type)]] armour, hitting zombies a second time.
 ### Almanac
 
 Almanac entry.

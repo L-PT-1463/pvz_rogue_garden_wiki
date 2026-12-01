@@ -1,6 +1,6 @@
 # Puff-shroom
 
-Puff-shroom is a mushroom that fires a cloud of spores, hitting all zombies in a medium range in front of it.
+Puff-shroom is a mushroom that fires a cloud of spores, hitting zombies in a medium range in front of it.
 
 ![[puff-shroom.png|236]]
 

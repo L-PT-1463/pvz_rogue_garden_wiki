@@ -39,7 +39,7 @@ Almanac entry.
 
 Thorn Fencer is a regular plant from [[The Zombosseum]].
 
-It stabs at the two tiles in front of itself, targeting the front-most zombie in range with a *[[Spread]]* Straight *[[Pierce]]* attack.
+It stabs at the 2 tiles in front of itself, targeting a zombie in range with a *[[Spread]]* Straight *[[Pierce]]* attack.
 
 Thorn Fencer's *[[Spread]]* trait is increased by 1 stack for every consecutive turn it attacks, up to 3. If it does not attack for two consecutive turns, its Spread trait resets to 1 stack.
 ### Almanac

@@ -37,7 +37,7 @@ Almanac entry.
 
 Blastberry Vine is a regular *[[Vine]]* plant from the [[Pirate's Beach]] and [[Steam City]].
 
-It fires explosive clusters of grapes, making a Lobbed attack at the front-most zombie in its lane and the two tiles behind.
+It fires explosive clusters of grapes, making a Lobbed attack at the front-most zombie in its lane and the 2 tiles behind.
 ### Almanac
 
 Almanac entry.

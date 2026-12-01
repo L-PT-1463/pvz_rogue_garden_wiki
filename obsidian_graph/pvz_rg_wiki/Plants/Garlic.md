@@ -39,7 +39,7 @@ Almanac entry.
 
 Garlic is a protector plant.
 
-It does not attack. If granted an attack, it breaths garlic breath down its lane, making a Straight *[[Pierce]]* and *[[Strike-through]]* attack if there is a zombie in range. Zombies caught in its breath move to an adjacent lane if the space allows it.
+It does not attack. If granted an attack, it breaths garlic breath down its lane, making a Straight *[[Pierce]]* and *[[Strikethrough]]* attack if there is a zombie in range. Zombies caught in its breath move to an adjacent lane if the space allows it.
 
 When hit by a Munch attack, Garlic moves that zombie to an adjacent lane, if the space allows it.
 ### Almanac

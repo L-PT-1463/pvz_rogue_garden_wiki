@@ -37,7 +37,7 @@ Almanac entry.
 
 Stunion is a regular plant from the [[Jurassic Marsh]].
 
-Attacks the two tiles in front of itself, making a Straight *[[Pierce]]* and *[[Strike-through]]*, *[[Stun]]* attack if there is a zombie in range. It vanquishes itself after attacking.
+Attacks the 2 tiles in front of itself, making a Straight *[[Pierce]]* and *[[Strikethrough]]*, *[[Stun]]* attack if there is a zombie in range. It vanquishes itself after attacking.
 ### Almanac
 
 Almanac entry.

@@ -1,6 +1,6 @@
 # Shine Vine
 
-Shine Vine is a vine plant that boosts sun production.
+Shine Vine is a vine plant that buffs sun production.
 
 ![[missing_image.png|236]]
 

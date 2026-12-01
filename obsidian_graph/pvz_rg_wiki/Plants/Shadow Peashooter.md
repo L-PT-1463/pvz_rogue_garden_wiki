@@ -39,7 +39,7 @@ Almanac entry.
 
 Shadow Peashooter is a regular plant from the [[Dark Ages]], exclusive to [[Castle]] gardens.
 
-It shoots shadow peas down its lane, making a Straight attack if there is a zombie in range. The attacks gains *[[Strike-through]]* and *[[Stall]]* if shadow-powered.
+It shoots shadow peas down its lane, making a Straight attack if there is a zombie in range. The attacks gains *[[Strikethrough]]* and *[[Stall]]* if shadow-powered.
 ### Almanac
 
 Almanac entry.

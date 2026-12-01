@@ -10,7 +10,7 @@ Ensign Uproot is a ranged flying plant that relocates plants and zombies.
 | Tribes            |                                                             |
 ## Origins
 
-Ensign Uproot is an official Plants vs Zombie plant that made its debut in Plants vs Zombies 2, where it is a superpower of [[Beta Carrotina]] and when placed moves a plant or zombie.
+Ensign Uproot is an official Plants vs Zombie plant that made its debut in Plants vs Zombies Heroes, where it is a superpower of [[Beta Carrotina]] and when placed moves a plant or zombie.
 ## In PvZ: Rogue Garden
 
 Description of the plant in Rogue Garden

@@ -39,7 +39,7 @@ Almanac entry.
 
 Venus Flytrap is a regular plant the [[Jurassic Marsh]] and [[Steam City]], where it is exclusive to [[Greenhouse]] gardens.
 
-It bites at the two tiles in front of itself, making a Straight attack at the front-most zombie in range. This heals the plant in front of Venus Flytrap for the damage dealt.
+It bites at the 2 tiles in front of itself, making a Straight attack if there is a zombie in range. This heals the plant in front of Venus Flytrap for the damage dealt.
 ### Almanac
 
 Almanac entry.

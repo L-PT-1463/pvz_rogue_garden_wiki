@@ -37,7 +37,7 @@ Almanac entry.
 
 Poppin' Poppies is a regular plant from [[The Zombosseum]] and [[Steam City]].
 
-It punches zombies in the two tiles in front of itself, making a Straight attack at the front-most zombie in range.
+It punches zombies in the 2 tiles in front of itself, making a Straight attack if there is a zombie in range.
 
 At the start of the turn, if possible, Poppin' Poppies spawns a [[Lil' Buddy]] somewhere in the 3x3 area around it.
 ### Almanac

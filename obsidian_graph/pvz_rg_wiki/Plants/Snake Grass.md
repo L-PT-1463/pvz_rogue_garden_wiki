@@ -37,7 +37,7 @@ Almanac entry.
 
 Snake Grass is a regular *[[Amphibious]]* plant from [[The Zombosseum]], the [[Lost City]] and the [[Neon Carnival]], where it is exclusive to [[Bog of Enlightenment]] gardens.
 
-It attacks the two tiles directly in front of itself, making a Straight attack at the front-most zombie in range. 
+It attacks the 2 tiles directly in front of itself, making a Straight attack if there's a zombie in range. 
 
 At the start of the turn, Snake Grass creates another Snake Grass in the tile in front of itself when possible.
 ### Almanac
