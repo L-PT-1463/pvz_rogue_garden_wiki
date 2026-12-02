@@ -49,184 +49,231 @@ string list = "ZCorp Drone, ZCorp Swarm Drone, ZCorp EMP Drone, ZCorp Shield Gen
 
 //Note: The game presents mutliple zombie body types. These are divided into three main categories; Imp, Zombie and Gargantuar that are tracked seperately for certain abilities. Zombies are also split into three body types, the only difference in these is appearance. These are; Regular - your typical browncoat body type, Bully - the pusher type zombies from PvZ 2, and Grunt - the fat worker type from PvZ1 (in Digger Zombie) or GW (in the Engineer)
 
-//basics
-        
-    //browncoat_zombie
-        string  description = "Regular Garden-variety Zombie.";
-        double  hp          = 10;
-        double  armour      = 0;
-        int     cr          = 1;
-        double  speed       = normal;
-        double  dmg         = 1;
-        double  aps         = 2;
-        string  almanac     = "This zombie loves brains. Can't get enough. Brains, brains, brains day in and night out. Old and stinky brains? Rotten brains? Brains clearly past their prime? Doesn't matter: Browncoat Zombie wants'em.";
-        string  origin      = "PvZ 1";
+//variant_browncoat_zombie:balloon_zombie
+    string  description = "Regular airborn zombie.";
+    double  hp          = 10;
+    double  armour      = 0;
+    int     cr          = 1;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Flies towards your roof. When the balloon pops, the zombie drops down onto the garden. He takes 3 dmg on landing.";
+    string  almanac     = "The original Balloon Zombie was quite disappointed to see that the basics picked up on his technique.";
+    string  origin      = "PvZ 1";
 
-    //flag_zombie
-        string  description = "Flag Zombie announces the arrival of many things, notably Huge Waves of zombies.";
-        double  hp          = 10;
-        double  armour      = 0;
-        //int   cr          = n/a;
-        double  speed       = fast;
-        double  dmg         = 1;
-        double  aps         = 2;
-        string  almanac     = "Make no mistake, Flag Zombie loves brains. In fact, he called himself Brain - unfortunately his spelling impairment led to his ID saying 'Brian' instead. However, somewhere down the line he also picked up a fascination with flags. Maybe it's because the flags always have brains on them. Hard to say.";
-        string  origin      = "PvZ 1";
-        //for every respective event variant, please reffer to "flagz_list.cs"
+//variant_conehead_zombie:balloon_conehead_zombie
+    string  description = "His lit-up cone headpiece makes him twice as though as normal baloon zombies.";
+    double  hp          = 10;
+    double  armour      = 18;
+    int     cr          = 2;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Flies towards your roof. When the balloon pops, the zombie drops down onto the garden. He takes 3 dmg on landing.";
+    string  almanac     = "His cone is used to allow pilots to see the landing track from the sky. If you get enough Baloon Conehead Zombies together, that should be enough to pull a fun prank on a passager train.";
+    string  origin      = "PvZ 2 China (Pilot Zombie)";
 
-    //conehead_zombie
-        string  description = "His traffic cone headpiece makes him twice as though as normal zombies.";
-        double  hp          = 10;
-        double  armour      = 18;
-        int     cr          = 2;
-        double  speed       = normal;
-        double  dmg         = 1;
-        double  aps         = 2;
-        string  almanac     = "Conehead Zombie shuffled mindlessly forward like every other zombie. But something made him stop, made him pick up a traffic cone and put it on his head.";
-        string  origin      = "PvZ 1";
+//variant_screen_door_zombie:balloon_kite_zombie
+    string  description = "His pink kite is an effective shield.";
+    double  hp          = 10;
+    double  armour      = 58;
+    int     cr          = 4;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Flies towards your roof. When the balloon pops, the zombie drops down onto the garden. He takes 3 dmg on landing. Screendoor blocks incoming, non-piercing attacks from the front and can be removed by magnet-shroom.";
+    string  almanac     = "He couldn't quite get his kite to fly in the wind so he decided to just fly himself instead.";
+    string  origin      = "Rogue Garden";
 
-    //screen_door_zombie
-        string  description = "His screen door is an effective shield.";
-        double  hp          = 10;
-        double  armour      = 58;
-        int     cr          = 4;
-        double  speed       = normal;
-        double  dmg         = 1;
-        double  aps         = 2;
-        string special      = "Screendoor blocks incoming, non-piercing attacks from the front and can be removed by magnet-shroom.";
-        string  almanac     = "He got his screen door from the last inexpertly defended home he visited, after he ate the homeowner's brains.";
-        string  origin      = "PvZ 1";
+//variant_buckethead_zombie:enginehead_zombie
+    string  description = "His engine hat makes him extremely resistant to damage.";
+    double  hp          = 10;
+    double  armour      = 55;
+    int     cr          = 6;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string  special     = "Flies towards your roof. When the balloon pops, the zombie drops down onto the garden. He takes 3 dmg on landing. Bucket can be removed by Magnetshroom";
+    string  almanac     = "No one knows where he got that plane engine from, which is incredibly worrying.";
+    string  origin      = "PvZ 2 China (Pilot Zombie)";
 
-    //buckethead_zombie
-        string  description = "His bucket hat makes him extremely resistant to damage.";
-        double  hp          = 10;
-        double  armour      = 55;
-        int     cr          = 6;
-        double  speed       = normal;
-        double  dmg         = 1;
-        double  aps         = 2;
-        string  special     = "Bucket can be removed by Magnetshroom";
-        string  almanac     = "Buckethead Zombie always wore a bucket. Part of it was to assert uniqueness in an uncaring world. Mostly he just forgot it was there in the first place.";
-        string  origin      = "PvZ 1";
-    
-    //brickhead_zombie
-        string  description = "Brickhead Zombie's brick head provides thorough brickheaded brickheadness.";
-        double  hp          = 10;
-        double  armour      = 95;
-        int     cr          = 8;
-        double  speed       = normal;
-        double  dmg         = 1;
-        double  aps         = 2;
-        string  almanac     = "After consultation with various storybook wolves, it was determined that straw helmets and wood helmets were not up to snuff, and that brick helmets had to be seriously considered.";
-        string  origin      = "PvZ 2";
-    
-            //variant_basic:ducky_tuber_zombie
-                string  description = "The ducky tube allows this zombie to float on water.";
-                //stats_of_relevent_basics
-                string  special     = "Only spawns in the pool.";
-                string  almanac     = "It takes a certain kind of zombie to be a Ducky Tuber. Not every zombie can handle it. Some crack. They can't take it. They walk away and give up on brains forever.";
-                string  origin      = "PvZ 1";
-                //for every respective basic variant, please reffer to "basics_list.cs"
-                
-            //variant_basic:balloon_zombie
-                string description  = "A regular airborn zombie.";
-                //stats_of_relevent_basics
-                string special      = "Flies towards your roof. When the balloon pops, the zombie drops down onto the garden. He takes 3 dmg on landing.";
-                string almanac      = "The original Balloon Zombie was quite disappointed to see that the basics picked up on his technique.";
-                string origin       = "PvZ 1";
-                //for every respective basic variant, please reffer to "basics_list.cs"
+//variant_brickhead_zombie:birdhousehead_zombie
+    string  description = "Birdhousehead's bird house head provides birds a house on his head.";
+    double  hp          = 10;
+    double  armour      = 95;
+    int     cr          = 8;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Flies towards your roof. When the balloon pops, the zombie drops down onto the garden. He takes 3 dmg on landing.";
+    string  almanac     = "Birdhousehead Zombie doesn't know he's wearing a birdhouse, so he gets confused whenever a blue jay flies straight into his eye.";
+    string  origin      = "Rogue Garden";
 
-            //variant_basic:brownparka_zombie
-                string description  = "The zombie's brown parka protects him from the cold.";
-                //stats_of_relevent_basics
-                string special      = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling.";
-                string almanac      = "Though many see the use of thicker clothing as a simple survival instinct, Brown Parka Zombie disapproves of this theory. For him, it's all about fashion.";
-                string origin       = "PvZ 2 (Frostbite Caves basic)";
-                //for every respective basic variant, please reffer to "basics_list.cs"
+//variant_browncoat_zombie:brownparka_zombie
+    string  description = "The zombie's brown parka protects him from the cold.";
+    double  hp          = 10;
+    double  armour      = 0;
+    int     cr          = 1;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling.";
+    string  almanac     = "Though many see the use of thicker clothing as a simple survival instinct, Brown Parka Zombie disapproves of this theory. For him, it's all about fashion.";
+    string  origin      = "PvZ 2 (Frostbite Caves basic)";
 
-            //variant_basic:zcorp_zombie
-                string description  = "A typical ZCorp Incorporated employee.";
-                //stats_of_relevent_basics
-                string special      = "Only spawns during the 'Rush Hour' ambush or when spawned by the ZCorp Customer Service and Conga Leader Zombie.";
-                string almanac      = "He was issued the standard ZCorp coffee mug at orientation.";
-                string origin       = "PvZ 2";
-                //for every respective basic variant, please reffer to "basics_list.cs"
+//variant_conehead_zombie:brownparka_conehead_zombie
+    string  description = "His souvenir headpiece makes him twice as though as normal zombies.";
+    double  hp          = 10;
+    double  armour      = 18;
+    int     cr          = 2;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling.";
+    string  almanac     = "He got his cone from a visit to Mount Fuji.";
+    string  origin      = "PvZ 2 China (Samurai World conehead)";
 
-//default_zombies
-    
-    //imp
-        string  description = "A small zombie that shuffles through your defenses. Often thrown into it.";
-        double  hp          = 5;
-        double  armour      = 0;
-        int     cr          = 1;
-        double  speed       = fast;
-        double  dmg         = 0.5;
-        double  aps         = 3;
-        string  almanac     = "What he lacks in reach he more than makes up for with his bad attitude, or Zombattitude as he likes to call it. Don't encourage him.";
-        string  origin      = "PvZ 2";
+//variant_screen_door_zombie:sled_zombie
+    string  description = "His sled is an effective shield.";
+    double  hp          = 10;
+    double  armour      = 58;
+    int     cr          = 4;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling. Screendoor blocks incoming, non-piercing attacks from the front and can be removed by magnet-shroom.";
+    string  almanac     = "Unfortunately for Sled Zombie, the garden is too flat for snow-sliding.";
+    string  origin      = "Rogue Garden";
 
-            //variant_imp:fishy_imp
-                string  description = "It's just an imp, but with a fin.";
-                //stats_of_imp
-                string  special     = "Only spawns in the pool.";
-                string  almanac     = "Throws the *best* pool parties.";
-                string  origin      = "PvZ Heroes";
+//variant_buckethead_zombie:pothead_zombie
+    string  description = "His pot hat makes him extremely resistant to damage.";
+    double  hp          = 10;
+    double  armour      = 55;
+    int     cr          = 6;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string  special     = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling. Bucket can be removed by Magnetshroom";
+    string  almanac     = "Why does he have a pot on his head? Because he's not going to be camping in winter so he might as well put it to use some other way.";
+    string  origin      = "PvZ 2 (Lost City buckethead)";
 
-            //variant_imp:paper_plane_imp
-                string  description = "It's just an imp, but on a paper plane.";
-                //stats_of_imp
-                string  special     = "Flies towards your roof.";
-                string  almanac     = "Paper Plane Imp realized the cons of the old balloon and made a new needle-proof mode of aerial movement.";
-                string  origin      = "Rogue Garden";
+//variant_brickhead_zombie:blockhead_zombie
+    string  description = "The ice block on his head provides some frostily blocky ice protection.";
+    double  hp          = 10;
+    double  armour      = 95;
+    int     cr          = 8;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling.";
+    string  almanac     = "The blockhead is a huge fan of the Brownparka Flag Zombie, so much so that he froze his head in just the same pattern as the flag.";
+    string  origin      = "PvZ 2";
 
-            //variant_imp:brownparka_imp
-                string  description = "It's just an imp, but with a winter jacket.";
-                //stats_of_imp
-                string  spceial     = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling.";
-                string  almanac     = "Brownparka Imp recently took up knitting. He started with a scarf, moved to mittens and eventually knitted an entire parka out of cloth he ripped off of Brownparka Gargantuar's brownparka.";
-                string  origin      = "PvZ 2 (Yeti Imp)";
+//variant_browncoat_zombie:zcorp_new_hire
+    string  description = "A typical ZCorp Incorporated employee.";
+    double  hp          = 10;
+    double  armour      = 0;
+    int     cr          = 1;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string  almanac     = "He was issued the standard ZCorp coffee mug at orientation.";
+    string  origin      = "PvZ 2";
 
-            //variant_imp:head_office_imp
-                string  description = "Even imps have to work in this economy.";
-                //stats_of_imp
-                string  special     = "Only spawns during the 'Rush Hour' ambush or when spawned by the ZCorp Customer Service.";
-                string  almanac     = "Head Office Imp's door is always open. It is, however, highly inadvisable to take him up on that offer.";
-                string  origin      = "PvZ 2 (Head Office Impgantuar)";
+//variant_conehead_zombie:zcorp_conehead
+    string  description = "The sign doesn't warn of slippery floors, but it should warn you of the extra health.";
+    double  hp          = 10;
+    double  armour      = 18;
+    int     cr          = 2;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string  almanac     = "When someone asks why the ZCorp Conehead joined the 'Fashion Roadblock Association', he always says: 'Oh, fashion.'";
+    string  origin      = "PvZ 3E China (Institute Conehead)";
 
-    //gargantuar
-        string  description = "Gargantuar is a gigantic zombie. He lobs an Imp at your garden after taking some damage.";
-        double  hp          = 190;
-        double  armour      = 0;
-        int     cr          = 20;
-        double  speed       = fast;
-        double  dmg         = 9999999999;
-        double  aps         = 0.5;
-        string  special     = "Throws an Imp upon reaching half hp.";
-        string  almanac     = "When Gargantuar walks, the Earth trembles. When he moans, other zombies fall silent. He is the zombie other zombies dream they could be. But he still can't find a girlfriend.";
-        string  origin      = "PvZ 2";
+//variant_screen_door_zombie:zcorp_wc_door
+    string  description = "His bathroom door is an effective shield.";
+    double  hp          = 10;
+    double  armour      = 58;
+    int     cr          = 4;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string special      = "Screendoor blocks incoming, non-piercing attacks from the front and can be removed by magnet-shroom.";
+    string  almanac     = "So that's where it went.";
+    string  origin      = "Rogue Garden";
 
-            //variant_gargantuar:deep_sea_gargantuar
-                string  description = "From the deep sea, straight to your pool.";
-                //stats_of_gargantuar
-                string  special     = "Only spawns in the pool. Throws a Fishy Imp upon reaching half hp.";
-                string  almanac     = "Has every single issue of Deep Sea Quarterly, but rarely has time to read them.";
-                string  origin      = "PvZ 2 ; PvZ Heroes";
-            
-            //variant_gargantuar:brownparka_gargantuar
-                string  description = "Other than a jacket, it also has three imps instead of one.";
-                //stats_of_gargantuar
-                string  spceial     = "Only spawns during winter. Immune to chilling and reduces the freezing effect of chilling. Throws 3 Brownparka Imps, at 75%, 50% and 25% hp.";
-                string  almanac     = "He very much hates those Imps on his back. The darn things are itchy. They're always stealing parts of his parka. But at this point, he'd probably miss them if they ever cleared up.";
-                string  origin      = "PvZ 2 (Sloth Gargantuar)";
+//variant_buckethead_zombie:zcorp_trashcan
+    string  description = "His recycling bin makes him extremely resistant to damage.";
+    double  hp          = 10;
+    double  armour      = 55;
+    int     cr          = 6;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string  special     = "Bucket can be removed by Magnetshroom";
+    string  almanac     = "ZCorp Trashcan named himself that before going green and switching for the recycling bin, the name just kind of stuck after that.";
+    string  origin      = "PvZ 2 (ZCorp New Hire Buckethead)";
 
-            //variant_gargantuar:gargantuar_legal
-                string  description = "Only the best and the beast in the business.";
-                //stats_of_gargantuar
-                string  special     = "Only spawns during the 'Rush Hour' ambush. Throws a Head Office Imp upon reachinh half hp.";
-                string  almanac     = "Gargantuar Legal delivers cease-and-desists the old-fashioned way: with a baseball bat.";
-                string  origin      = "PvZ 2 (Gargimp Legal)";
+//variant_brickhead_zombie:zcorp_holo-head
+    string  description = "Holo-Head's head-mounted holo-field provides hyper-protection.";
+    double  hp          = 10;
+    double  armour      = 95;
+    int     cr          = 8;
+    double  speed       = normal;
+    double  dmg         = 1;
+    double  aps         = 2;
+    string  almanac     = "He is SIGNIFICANTLY less productive than his Monitor Head co-worker, but that's fine; ZR gives him priviledges for having his head stuck in a futuristic headpiece, that and because he pays for their coffees.";
+    string  origin      = "PvZ 2";
 
-//miscellaneous_zombies
+//variant_imp:fishy_imp
+    string  description = "It's just an imp, but with a fin.";
+    //stats_of_imp
+    string  special     = "Only spawns in the pool.";
+    string  almanac     = "Throws the *best* pool parties.";
+    string  origin      = "PvZ Heroes";
+
+//variant_imp:paper_plane_imp
+    string  description = "It's just an imp, but on a paper plane.";
+    //stats_of_imp
+    string  special     = "Flies towards your roof.";
+    string  almanac     = "Paper Plane Imp realized the cons of the old balloon and made a new needle-proof mode of aerial movement.";
+    string  origin      = "Rogue Garden";
+
+//variant_imp:brownparka_imp
+    string  description = "It's just an imp, but with a winter jacket.";
+    //stats_of_imp
+    string  spceial     = "Only spawns during winter. Immune to chilling and reduces the freezing effect to chilling.";
+    string  almanac     = "Brownparka Imp recently took up knitting. He started with a scarf, moved to mittens and eventually knitted an entire parka out of cloth he ripped off of Brownparka Gargantuar's brownparka.";
+    string  origin      = "PvZ 2 (Yeti Imp)";
+
+//variant_imp:head_office_imp
+    string  description = "Even imps have to work in this economy.";
+    //stats_of_imp
+    string  special     = "Only spawns during the 'Rush Hour' ambush or when spawned by the ZCorp Customer Service.";
+    string  almanac     = "Head Office Imp's door is always open. It is, however, highly inadvisable to take him up on that offer.";
+    string  origin      = "PvZ 2 (Head Office Impgantuar)";
+
+//variant_gargantuar:deep_sea_gargantuar
+    string  description = "From the deep sea, straight to your pool.";
+    //stats_of_gargantuar
+    string  special     = "Only spawns in the pool. Throws a Fishy Imp upon reaching half hp.";
+    string  almanac     = "Has every single issue of Deep Sea Quarterly, but rarely has time to read them.";
+    string  origin      = "PvZ 2 ; PvZ Heroes";
+
+//variant_gargantuar:brownparka_gargantuar
+    string  description = "Other than a jacket, it also has three imps instead of one.";
+    //stats_of_gargantuar
+    string  spceial     = "Only spawns during winter. Immune to chilling and reduces the freezing effect of chilling. Throws 3 Brownparka Imps, at 75%, 50% and 25% hp.";
+    string  almanac     = "He very much hates those Imps on his back. The darn things are itchy. They're always stealing parts of his parka. But at this point, he'd probably miss them if they ever cleared up.";
+    string  origin      = "PvZ 2 (Sloth Gargantuar)";
+
+//variant_gargantuar:gargantuar_legal
+    string  description = "Only the best and the beast in the business.";
+    //stats_of_gargantuar
+    string  special     = "Only spawns during the 'Rush Hour' ambush. Throws a Head Office Imp upon reachinh half hp.";
+    string  almanac     = "Gargantuar Legal delivers cease-and-desists the old-fashioned way: with a baseball bat.";
+    string  origin      = "PvZ 2 (Gargimp Legal)";
     
     //cosmic_browncoat_zombie
         string  special     = "Spawns a browncoat or browncoat variant on the neighbourghing lanes once he dies.";
@@ -240,31 +287,12 @@ string list = "ZCorp Drone, ZCorp Swarm Drone, ZCorp EMP Drone, ZCorp Shield Gen
         string  special     = "Once it walkes past 4 columns or once 2 waves have passed (whichever one comes first) he walks backwards and out of the garden. If he gets killed, spawns 2 Yeti zombies.";
         string  origin      = "PvZ Heroes";
 
-    //newspaper_zombie
-        string  description = "His newspaper provides limited defence, but great entertainment.";
-        double  hp          = 12;
-        double  armour      = 12;
-        int     cr          = 3;
-        double  speed       = normal;
-        double  dmg         = 1;
-        double  aps         = 2;
-        string  special     = "Becomes angry if the newspaper breaks, which increases his stats.";
-        string  almanac     = "Newspaper Zombie was *this* close to finishing his sudoku puzzle. No wonder he's freaking out.";
-        string  origin      = "PvZ 1";
+//elite_newspaper_zombie:sunday_edition_zombie
+    string  origin      = "PvZ 2";
 
-            //newspaper_zombie_angry
-                double  hp      = 12;
-                double  armour  = 0;
-                double  speed   = fast;
-                double  dmg     = 1;
-                double  aps     = 4;
-
-        //elite_newspaper_zombie:sunday_edition_zombie
-            string  origin      = "PvZ 2";
-
-        //elite_newspaper_zombie:newspaper_plane_zombie
-            string special = "Occasionally throws Paper Plane Imps.";
-            string origin  = "PvZ Heroes (Newspaper Zombie)";
+//elite_newspaper_zombie:newspaper_plane_zombie
+    string special = "Occasionally throws Paper Plane Imps.";
+    string origin  = "PvZ Heroes (Newspaper Zombie)";
 
     //pogo_zombie
         string  description = "Pogo Zombie hops to bypass your defenses.";
@@ -1124,10 +1152,6 @@ string list = "ZCorp Drone, ZCorp Swarm Drone, ZCorp EMP Drone, ZCorp Shield Gen
         string  special     = "Ignores sleeping plant. Has a chance to put the plant he is eating to sleep.";
         string  origin      = "Rogue Garden";
 
-    //zomboni
-        string  special     = "Affected by EMPeach. Creates an ice trail behind him that plants, except plant pots, cannot be planted on and Bobsleds can spawn on. Overrides Paint Bucket Zombie's Paint Trail.";
-        string  origin      = "PvZ 1";
-
     //space_cowimp
         string  special     = "Affected by EMPeach. Flies towards your roof. Moves to a neighbouring lane when he eats a plant.";
         string  origin      = "PvZ Heroes (Space Cowboy)";
@@ -1287,12 +1311,6 @@ string list = "ZCorp Drone, ZCorp Swarm Drone, ZCorp EMP Drone, ZCorp Shield Gen
 
     //aquatic_zombies
         
-        //snorkel_zombie
-            string  special     = "Only spawns in the pool. Dives underwater and only comes out to eat. He can be targeted and hit by lobbers while underwater.";
-
-                //elite_snorkel_zombie:zombie_deep_diver
-                    string  special     = "Only spawns in the pool. Dives underwater and only comes out to eat. Skips the first 1 to 3 plants he encounters and instead swims under them. He can't be targeted and hit by lobbers while underwater.";
-
         //surfer_zombie
             string  special     = "Only spawns during summer and spring. May spawn in the pool. If on land, carries a surfboard over his head that he smashes into the first plant he encounters and drops upon death. If in the pool, surfs rapidly, ignoring your plants except for tall-nut. Behaves like it would do in the pool when on shallow water lanes.";
 
@@ -1476,17 +1494,10 @@ string list = "ZCorp Drone, ZCorp Swarm Drone, ZCorp EMP Drone, ZCorp Shield Gen
     //cosmic_sports_star
         string  special     = "Once he reaches the garden, summons a random non-garg and non-mechanic zombie from the Sportive category in his lane and the neighbourghing lanes.";
         string  origin      = "PvZ Heroes";
-    
-    //pole_vaulting_zombie
-        string  origin      = "PvZ 1";
 
-        //variant_pole_vaulting_zombie:dolphin_rider_zombie
-            string  special     = "Only spawns in the pool. Swims on 'faster' speed while riding his dolphin. Jumps over the first plant he encounters and loses his dolphin. Can't jump over a tall-nut.";
-            string  origin      = "PvZ 1";
-
-        //elite_pole_vaulting_zombie:hog_rider_zombie
-            string  special     = "Can jump over Tall-nut";
-            string  origin      = "Clash of Clans";
+//elite_pole_vaulting_zombie:hog_rider_zombie
+    string  special     = "Can jump over Tall-nut";
+    string  origin      = "Clash of Clans";
 
     //catapult_zombie
         string  special     = "Affected by E.M.Peach.";
@@ -1549,10 +1560,6 @@ string list = "ZCorp Drone, ZCorp Swarm Drone, ZCorp EMP Drone, ZCorp Shield Gen
     //zombie_coach
         string  special     = "Gives all zombies in his lane +2 hp for every plant that dies in his lane whilst he's alive.";
         string  origin      = "PvZ Heroes";
-
-    //bobsled_team
-        string  special     = "Only spawns during winter or in Zomboni ice trail.";
-        string  origin      = "PvZ 1";
 
     //mecha-football_zombie
         string  special     = "Affected by E.M.Peach. Pushes plants back for as long as there is space behind it.";
@@ -2151,11 +2158,6 @@ string list = "ZCorp Drone, ZCorp Swarm Drone, ZCorp EMP Drone, ZCorp Shield Gen
         string  origin      = "PvZ Heroes ; PvZ GW";
 
     //dancing_zombies: only spawn in the music event, each event is dedicated to a single zombie.
-        
-        //jack-in-the-box_zombie
-            string  event_name  = "Asylum Escape";
-            string  special     = "Eventually explodes in a 3x3 area. Jack-in-the-box can be removed by Magnetshroom.";
-            string  origin      = "PvZ 1";
         
         //cuckoo_zombie
             string  event_name  = "Asylum Escape";

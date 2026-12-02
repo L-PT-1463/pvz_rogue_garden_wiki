@@ -34,12 +34,10 @@ Brickhead Zombie is the common days third tier armoured basic.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ: Lawnmaggedon
 
 Description of the zombie in Lawnmaggedon.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ Clicker

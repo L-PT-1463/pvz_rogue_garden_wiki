@@ -34,7 +34,6 @@ Browncoat Zombie is the common days basic, with no unique features.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ ZPG - Zombie RPG
 
 Browncoat Zombie is a basic Spawnling.
@@ -42,8 +41,8 @@ Browncoat Zombie is a basic Spawnling.
 It bites at the plants.
 ### Inventory
 
-| Weapon | [[Bite]] |
-| ------ | -------- |
+| Weapon | [[Bite Weapon\|Bite]] |
+| ------ | --------------------- |
 ### Statistics
 
 | Toughness  |     |

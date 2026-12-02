@@ -34,7 +34,6 @@ Conehead Zombie is the common days first tier armoured basic.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ ZPG - Zombie RPG
 
 Conehead Zombie is a simple armoured Spawnling.
@@ -42,9 +41,9 @@ Conehead Zombie is a simple armoured Spawnling.
 It bites at the plants and wears a weak helmet.
 ### Inventory
 
-| Weapon | [[Bite]] |
-| ------ | -------- |
-| Armour | [[Cone]] |
+| Weapon | [[Bite Weapon\|Bite]] |
+| ------ | --------------------- |
+| Armour | [[Cone Armour\|Cone]] |
 ### Statistics
 
 | Toughness  |     |

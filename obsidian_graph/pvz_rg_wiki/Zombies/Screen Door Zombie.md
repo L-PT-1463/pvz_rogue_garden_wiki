@@ -1,6 +1,6 @@
 # Screen Door Zombie
 
-Screen Door Zombie is a basic armoured zombie protected only from the frontt-
+Screen Door Zombie is a basic armoured zombie protected only from the front.
 
 ![[missing_image.png|236]]
 
@@ -15,10 +15,13 @@ Though it is never recognized as a basic in later official games, its [[Browncoa
 ## In PvZ: Rogue Garden
 
 Screen Door Zombie is the common days shielded basic.
+
+It holds a [[Magnetic|magnetic screen door]], which protects Screen Door Zombie from incoming attacks.
 ### Variants
 
 | Name                    | Variant Type                                      |
 | ----------------------- | ------------------------------------------------- |
+| Screen Door Zombie      | Standard variant, with no additional features.    |
 | [[Lounge Chair Zombie]] | Amphibious variant for the backyard pool lanes.   |
 | [[Balloon Kite Zombie]] | Airborne variant that targets the roof.           |
 | [[Sled Zombie]]         | Chill-immune winter variant with a stylish parka. |
@@ -35,12 +38,10 @@ Screen Door Zombie is the common days shielded basic.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ: Lawnmaggedon
 
 Description of the zombie in Lawnmaggedon.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ Clicker

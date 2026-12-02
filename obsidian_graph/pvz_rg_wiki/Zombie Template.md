@@ -17,9 +17,10 @@ Zombie is an official Plants vs Zombie zombie that made its debut in
 Description of the zombie in Rogue Garden.
 ### Variants
 
-| Name | Variant Type |
-| ---- | ------------ |
-|      |              |
+| Name | Variant Type                                   |
+| ---- | ---------------------------------------------- |
+|      | Standard variant, with no additional features. |
+|      |                                                |
 ### Statistics
 
 | Toughness        |     |
@@ -32,7 +33,6 @@ Description of the zombie in Rogue Garden.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ ZPG - Zombie RPG
 
 Description of the zombie in ZPG - Zombie RPG.
@@ -57,5 +57,4 @@ Description of the zombie in Lawnmaggedon.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ Clicker

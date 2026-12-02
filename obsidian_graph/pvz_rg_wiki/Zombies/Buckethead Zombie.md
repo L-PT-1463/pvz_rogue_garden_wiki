@@ -13,6 +13,8 @@ Buckethead Zombie is an official Plants vs Zombie zombie that made its debut in 
 ## In PvZ: Rogue Garden
 
 Buckethead Zombie is the common days second tier armoured basic.
+
+It wears a [[Magnetic|magnetic bucket]] as a helmet, increasing its toughness.
 ### Variants
 
 | Name                       | Variant Type                                      |
@@ -34,12 +36,10 @@ Buckethead Zombie is the common days second tier armoured basic.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ: Lawnmaggedon
 
 Description of the zombie in Lawnmaggedon.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ Clicker

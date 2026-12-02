@@ -44,8 +44,8 @@ Imp is a basic Spawnling.
 It bites at the plants.
 ### Inventory
 
-| Weapon    | [[Bite]] |
-| --------- | -------- |
+| Weapon | [[Bite Weapon\|Bite]] |
+| ------ | --------------------- |
 ### Statistics
 
 | Toughness  |     |
@@ -60,5 +60,4 @@ Description of the zombie in Lawnmaggedon.
 ### Almanac
 
 Almanac entry.
-
 ## In PvZ Clicker
